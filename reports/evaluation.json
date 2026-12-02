@@ -1,0 +1,67 @@
+{
+  "evaluation_dataset": "SemEval-2014 Task 4 Laptops Held-Out Gold Test Set",
+  "aspect_extraction": {
+    "status": "EVALUATED",
+    "token_macro_precision": 0.6677,
+    "token_macro_recall": 0.7327,
+    "token_macro_f1": 0.6986,
+    "b_asp_f1": 0.7603,
+    "i_asp_f1": 0.637,
+    "term_span_precision": 0.5339,
+    "term_span_recall": 0.6703,
+    "term_span_f1": 0.5944,
+    "total_gold_terms": 634,
+    "total_predicted_terms": 796,
+    "exact_matched_terms": 425
+  },
+  "sentiment_classification": {
+    "status": "EVALUATED",
+    "accuracy": 0.6379,
+    "macro_f1": 0.5824,
+    "total_test_instances": 638,
+    "per_class": {
+      "negative": {
+        "precision": 0.453,
+        "recall": 0.6406,
+        "f1": 0.5307,
+        "support": 128
+      },
+      "neutral": {
+        "precision": 0.5,
+        "recall": 0.3905,
+        "f1": 0.4385,
+        "support": 169
+      },
+      "positive": {
+        "precision": 0.7969,
+        "recall": 0.7595,
+        "f1": 0.7778,
+        "support": 341
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "matrix": [
+        [
+          82,
+          25,
+          21
+        ],
+        [
+          58,
+          66,
+          45
+        ],
+        [
+          41,
+          41,
+          259
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,4866 @@
+[
+  {
+    "id": "453",
+    "text": "There are several programs for school or office use (Pages, Numbers, Keynote, etc.), music (Garageband), photo management (Photo Booth, iPhoto), video-editing or movie-making (iMovie), etc.",
+    "aspects": [
+      {
+        "term": "programs",
+        "polarity": "neutral",
+        "from": 18,
+        "to": 26
+      },
+      {
+        "term": "Garageband",
+        "polarity": "neutral",
+        "from": 92,
+        "to": 102
+      },
+      {
+        "term": "Photo Booth",
+        "polarity": "neutral",
+        "from": 123,
+        "to": 134
+      },
+      {
+        "term": "iPhoto",
+        "polarity": "neutral",
+        "from": 136,
+        "to": 142
+      },
+      {
+        "term": "iMovie",
+        "polarity": "neutral",
+        "from": 176,
+        "to": 182
+      },
+      {
+        "term": "video-editing",
+        "polarity": "neutral",
+        "from": 145,
+        "to": 158
+      },
+      {
+        "term": "movie-making",
+        "polarity": "neutral",
+        "from": 162,
+        "to": 174
+      },
+      {
+        "term": "photo management",
+        "polarity": "neutral",
+        "from": 105,
+        "to": 121
+      },
+      {
+        "term": "music",
+        "polarity": "neutral",
+        "from": 85,
+        "to": 90
+      },
+      {
+        "term": "Pages",
+        "polarity": "neutral",
+        "from": 53,
+        "to": 58
+      },
+      {
+        "term": "Numbers",
+        "polarity": "neutral",
+        "from": 60,
+        "to": 67
+      },
+      {
+        "term": "Keynote",
+        "polarity": "neutral",
+        "from": 69,
+        "to": 76
+      },
+      {
+        "term": "school or office use",
+        "polarity": "neutral",
+        "from": 31,
+        "to": 51
+      }
+    ]
+  },
+  {
+    "id": "1959",
+    "text": "The feel of this is better than the Toshiba, too.",
+    "aspects": [
+      {
+        "term": "feel",
+        "polarity": "positive",
+        "from": 4,
+        "to": 8
+      }
+    ]
+  },
+  {
+    "id": "235",
+    "text": "The screen is bright and clear, the operating system is solid and friendly to a novice.",
+    "aspects": [
+      {
+        "term": "screen",
+        "polarity": "positive",
+        "from": 4,
+        "to": 10
+      },
+      {
+        "term": "operating system",
+        "polarity": "positive",
+        "from": 36,
+        "to": 52
+      }
+    ]
+  },
+  {
+    "id": "2544",
+    "text": "if this computer every breaks down on me i will most definatly get the same one again.",
+    "aspects": []
+  },
+  {
+    "id": "2949",
+    "text": "It discharges too quickly.",
+    "aspects": [
+      {
+        "term": "discharges",
+        "polarity": "negative",
+        "from": 3,
+        "to": 13
+      }
+    ]
+  },
+  {
+    "id": "2374",
+    "text": "I have not have any problems.",
+    "aspects": []
+  },
+  {
+    "id": "1365",
+    "text": "Purchased a Toshiba Lap top it worked good until just after the warrenty went out.",
+    "aspects": [
+      {
+        "term": "warrenty",
+        "polarity": "negative",
+        "from": 64,
+        "to": 72
+      }
+    ]
+  },
+  {
+    "id": "2220",
+    "text": "The computer loads in about a 1/10th of the time that my PC did, and I have all of the programs that were on my PC.",
+    "aspects": [
+      {
+        "term": "programs",
+        "polarity": "positive",
+        "from": 87,
+        "to": 95
+      },
+      {
+        "term": "loads",
+        "polarity": "positive",
+        "from": 13,
+        "to": 18
+      }
+    ]
+  },
+  {
+    "id": "2817",
+    "text": "Bought it to use mostly for oline classes.",
+    "aspects": []
+  },
+  {
+    "id": "11",
+    "text": "DEFINITELY recommended!!!",
+    "aspects": []
+  },
+  {
+    "id": "621",
+    "text": "-Called headquarters again, they report that TFT panel is broken, should be fixed by the end of the week (week 3).",
+    "aspects": [
+      {
+        "term": "TFT panel",
+        "polarity": "negative",
+        "from": 45,
+        "to": 54
+      }
+    ]
+  },
+  {
+    "id": "435",
+    "text": "They sent it back with a huge crack in it and it still didn't work.",
+    "aspects": [
+      {
+        "term": "work",
+        "polarity": "negative",
+        "from": 62,
+        "to": 66
+      }
+    ]
+  },
+  {
+    "id": "326",
+    "text": "I would definitely reccomend this if you are in the market for an easy to use, stylish, fun, awesome computer.",
+    "aspects": [
+      {
+        "term": "use",
+        "polarity": "positive",
+        "from": 74,
+        "to": 77
+      }
+    ]
+  },
+  {
+    "id": "424",
+    "text": "The lesson learned here is: It does not pay to by this loyal to any brand, since all of them are there to simply to make as much money as possible, as fast as they can, and in this day and age, the customer no longer is right all the times.",
+    "aspects": []
+  },
+  {
+    "id": "2312",
+    "text": "It is so speedy.",
+    "aspects": []
+  },
+  {
+    "id": "173",
+    "text": "I returned the computer to HP and they kept it for 3 months.",
+    "aspects": []
+  },
+  {
+    "id": "1950",
+    "text": "Since I never really got to use this, I can't comment on anything except what went wrong after trying 2 of them.",
+    "aspects": []
+  },
+  {
+    "id": "1403",
+    "text": "I had the computer for a full year and it was a new computer.",
+    "aspects": []
+  },
+  {
+    "id": "1646",
+    "text": "But see the macbook pro is different because it may have a huge price tag but it comes with the full software that you would actually need and most of it has free future updates.",
+    "aspects": [
+      {
+        "term": "price tag",
+        "polarity": "neutral",
+        "from": 64,
+        "to": 73
+      },
+      {
+        "term": "software",
+        "polarity": "positive",
+        "from": 101,
+        "to": 109
+      },
+      {
+        "term": "updates",
+        "polarity": "positive",
+        "from": 170,
+        "to": 177
+      }
+    ]
+  },
+  {
+    "id": "2791",
+    "text": "Most everything is fine with this machine: speed, capacity, build.",
+    "aspects": [
+      {
+        "term": "speed",
+        "polarity": "positive",
+        "from": 43,
+        "to": 48
+      },
+      {
+        "term": "capacity",
+        "polarity": "positive",
+        "from": 50,
+        "to": 58
+      },
+      {
+        "term": "build",
+        "polarity": "positive",
+        "from": 60,
+        "to": 65
+      }
+    ]
+  },
+  {
+    "id": "2985",
+    "text": "My daughter uses it for games, email, facebook, pictures and music.",
+    "aspects": [
+      {
+        "term": "games",
+        "polarity": "neutral",
+        "from": 24,
+        "to": 29
+      }
+    ]
+  },
+  {
+    "id": "1208",
+    "text": "in 5 months the connect quality got worse and worse.",
+    "aspects": [
+      {
+        "term": "connect quality",
+        "polarity": "negative",
+        "from": 16,
+        "to": 31
+      }
+    ]
+  },
+  {
+    "id": "738",
+    "text": "Don't waste your money or time.",
+    "aspects": []
+  },
+  {
+    "id": "1374",
+    "text": "Also, if you need to talk to a representive at Microsoft, there is a charge, which I believe is robbery, since you are charged enormous amounts for a very badly designed system, which most people would have went with XP if they could.",
+    "aspects": [
+      {
+        "term": "representive at Microsoft",
+        "polarity": "negative",
+        "from": 31,
+        "to": 56
+      },
+      {
+        "term": "system",
+        "polarity": "negative",
+        "from": 170,
+        "to": 176
+      },
+      {
+        "term": "XP",
+        "polarity": "positive",
+        "from": 217,
+        "to": 219
+      }
+    ]
+  },
+  {
+    "id": "783",
+    "text": "I am currently out of town and called to inform them the broken part would be returned when I got back in town.",
+    "aspects": []
+  },
+  {
+    "id": "1203",
+    "text": "They are closed at 9pm eastern.",
+    "aspects": []
+  },
+  {
+    "id": "875",
+    "text": "I believe I purchased this in Dec 09 for my primary work laptop which is used 5-10 hours a day, 4-6 days a week.",
+    "aspects": []
+  },
+  {
+    "id": "120",
+    "text": "The DVD drive randomly pops open when it is in my backpack as well, which is annoying.",
+    "aspects": [
+      {
+        "term": "DVD drive",
+        "polarity": "negative",
+        "from": 4,
+        "to": 13
+      }
+    ]
+  },
+  {
+    "id": "2326",
+    "text": "Winters is on it's way and I imagine it will be cozy.",
+    "aspects": []
+  },
+  {
+    "id": "3014",
+    "text": "I fell in love with it.",
+    "aspects": []
+  },
+  {
+    "id": "2770",
+    "text": "Those things are very important - vital even!",
+    "aspects": []
+  },
+  {
+    "id": "1913",
+    "text": "This process continued to repeat itself until the mother board had been replaced 4 times and the hard drive replaced 3 times.",
+    "aspects": [
+      {
+        "term": "mother board",
+        "polarity": "negative",
+        "from": 50,
+        "to": 62
+      },
+      {
+        "term": "hard drive",
+        "polarity": "negative",
+        "from": 97,
+        "to": 107
+      }
+    ]
+  },
+  {
+    "id": "274",
+    "text": "The little battery that it did have would only last about an hour while just having it on the desktop.",
+    "aspects": [
+      {
+        "term": "battery",
+        "polarity": "negative",
+        "from": 11,
+        "to": 18
+      }
+    ]
+  },
+  {
+    "id": "1087",
+    "text": "EITHER WAY, THE KEYBOARD IS UNSATISFACTORY.",
+    "aspects": [
+      {
+        "term": "KEYBOARD",
+        "polarity": "negative",
+        "from": 16,
+        "to": 24
+      }
+    ]
+  },
+  {
+    "id": "2200",
+    "text": "I'm making the switch and finding that my biggest problem is trying to do things the 'old' way - and Apple does, indeed, have the better idea.",
+    "aspects": []
+  },
+  {
+    "id": "1204",
+    "text": "After paying several hundred dollars for this service, it is frustrating that you cannot get help after hours.",
+    "aspects": [
+      {
+        "term": "service",
+        "polarity": "negative",
+        "from": 46,
+        "to": 53
+      }
+    ]
+  },
+  {
+    "id": "657",
+    "text": "It bluescreened on me without any warning, running simply basic Chrome.",
+    "aspects": [
+      {
+        "term": "Chrome",
+        "polarity": "negative",
+        "from": 64,
+        "to": 70
+      }
+    ]
+  },
+  {
+    "id": "79",
+    "text": "The OS takes some getting used to especially after being a Windows user for so long but the learning curve is so worth it!",
+    "aspects": [
+      {
+        "term": "OS",
+        "polarity": "neutral",
+        "from": 4,
+        "to": 6
+      },
+      {
+        "term": "Windows",
+        "polarity": "neutral",
+        "from": 59,
+        "to": 66
+      }
+    ]
+  },
+  {
+    "id": "1516",
+    "text": "The Macbooks worth every penny.",
+    "aspects": []
+  },
+  {
+    "id": "2325",
+    "text": "But I don't see it as a problem.",
+    "aspects": []
+  },
+  {
+    "id": "2711",
+    "text": "Seems to slow down occassionally but can run many applications (ie Internet tabs, programs, etc) simultaneously.",
+    "aspects": [
+      {
+        "term": "applications",
+        "polarity": "positive",
+        "from": 50,
+        "to": 62
+      },
+      {
+        "term": "programs",
+        "polarity": "neutral",
+        "from": 82,
+        "to": 90
+      },
+      {
+        "term": "Internet tabs",
+        "polarity": "positive",
+        "from": 67,
+        "to": 80
+      }
+    ]
+  },
+  {
+    "id": "1371",
+    "text": "That was a big mistake.",
+    "aspects": []
+  },
+  {
+    "id": "2583",
+    "text": "the screen brightness automatically adjusts.",
+    "aspects": [
+      {
+        "term": "screen brightness",
+        "polarity": "neutral",
+        "from": 4,
+        "to": 21
+      }
+    ]
+  },
+  {
+    "id": "1023",
+    "text": "This has happened three times so far.",
+    "aspects": []
+  },
+  {
+    "id": "1122",
+    "text": "An absolutely hateful machine that no one should get of their own free will.",
+    "aspects": []
+  },
+  {
+    "id": "1630",
+    "text": "I took it back for an Asus and same thing- blue screen which required me to remove the battery to reset.",
+    "aspects": [
+      {
+        "term": "battery",
+        "polarity": "neutral",
+        "from": 87,
+        "to": 94
+      }
+    ]
+  },
+  {
+    "id": "708",
+    "text": "It would take up too much time to do reaearch for my papers and I would be up hours-just because the computer was too slow.",
+    "aspects": []
+  },
+  {
+    "id": "2307",
+    "text": "The Toshiba Net book operates very well.",
+    "aspects": [
+      {
+        "term": "operates",
+        "polarity": "positive",
+        "from": 21,
+        "to": 29
+      }
+    ]
+  },
+  {
+    "id": "2602",
+    "text": "Sure, the initial out of pocket expense is greater, but that should not dissuade anyone from the fact that these machines run like none other on the planet, and when I factor in all the money in that I wasted on Geek Squad and the latest patches to de-corrupt my infested PCs, it probably comes out about even anyhow.",
+    "aspects": [
+      {
+        "term": "expense",
+        "polarity": "negative",
+        "from": 32,
+        "to": 39
+      },
+      {
+        "term": "run",
+        "polarity": "positive",
+        "from": 122,
+        "to": 125
+      }
+    ]
+  },
+  {
+    "id": "86",
+    "text": "I have had my new Macbook Pro i5 for a couple of days and have recycled ALL of my old PC laptops.",
+    "aspects": []
+  },
+  {
+    "id": "2392",
+    "text": "Am very glad I bought it, great netbook, low price.",
+    "aspects": [
+      {
+        "term": "price",
+        "polarity": "positive",
+        "from": 45,
+        "to": 50
+      }
+    ]
+  },
+  {
+    "id": "1585",
+    "text": "He gave me this PC about 3 years ago and up to this point im still sitting here using it.",
+    "aspects": []
+  },
+  {
+    "id": "2320",
+    "text": "I bought a Logitech desktop set in anticipation for using with the MBP, but I use the touchpad 90% of the time.",
+    "aspects": [
+      {
+        "term": "touchpad",
+        "polarity": "positive",
+        "from": 86,
+        "to": 94
+      }
+    ]
+  },
+  {
+    "id": "2043",
+    "text": "HP didn't fix it.",
+    "aspects": []
+  },
+  {
+    "id": "1232",
+    "text": "And Toshiba is totally unconcerned.",
+    "aspects": []
+  },
+  {
+    "id": "1780",
+    "text": "I bought my first MacBook after seeing the product demonstrated.",
+    "aspects": []
+  },
+  {
+    "id": "963",
+    "text": "Another THREE weeks later I had my laptop back with a new mousepad, keys, and casing.",
+    "aspects": [
+      {
+        "term": "mousepad",
+        "polarity": "neutral",
+        "from": 58,
+        "to": 66
+      },
+      {
+        "term": "keys",
+        "polarity": "neutral",
+        "from": 68,
+        "to": 72
+      },
+      {
+        "term": "casing",
+        "polarity": "neutral",
+        "from": 78,
+        "to": 84
+      }
+    ]
+  },
+  {
+    "id": "1620",
+    "text": "I will never go back to Windows!",
+    "aspects": [
+      {
+        "term": "Windows",
+        "polarity": "negative",
+        "from": 24,
+        "to": 31
+      }
+    ]
+  },
+  {
+    "id": "994",
+    "text": "I first purchased this Dell model \"1764\" on April 6, 201",
+    "aspects": []
+  },
+  {
+    "id": "1270",
+    "text": "Dell wanted to charge us for everything everytime I called them with a problem.",
+    "aspects": []
+  },
+  {
+    "id": "59",
+    "text": "The computer runs extremely slowly, whether opening Word or My Computer.",
+    "aspects": [
+      {
+        "term": "runs",
+        "polarity": "negative",
+        "from": 13,
+        "to": 17
+      }
+    ]
+  },
+  {
+    "id": "1420",
+    "text": "Then after paying for it to be examined I was told it was same problem cited on website but I'd have to pay anyways since it was past warrenty.",
+    "aspects": [
+      {
+        "term": "warrenty",
+        "polarity": "negative",
+        "from": 134,
+        "to": 142
+      }
+    ]
+  },
+  {
+    "id": "1493",
+    "text": "\"> iPhoto is probably the best program I have ever worked with: easy and convenient.",
+    "aspects": [
+      {
+        "term": "iPhoto",
+        "polarity": "positive",
+        "from": 4,
+        "to": 10
+      }
+    ]
+  },
+  {
+    "id": "2172",
+    "text": "The computer is a dream come true.",
+    "aspects": []
+  },
+  {
+    "id": "719",
+    "text": "It is easy to use, its keyboard easily accommodates large hands, and its weight is fantasic.",
+    "aspects": [
+      {
+        "term": "keyboard",
+        "polarity": "positive",
+        "from": 23,
+        "to": 31
+      },
+      {
+        "term": "weight",
+        "polarity": "positive",
+        "from": 73,
+        "to": 79
+      },
+      {
+        "term": "use",
+        "polarity": "positive",
+        "from": 14,
+        "to": 17
+      }
+    ]
+  },
+  {
+    "id": "2166",
+    "text": "It runs perfectly.",
+    "aspects": [
+      {
+        "term": "runs",
+        "polarity": "positive",
+        "from": 3,
+        "to": 7
+      }
+    ]
+  },
+  {
+    "id": "1934",
+    "text": "Within 3 weeks the same issues started happening AGAIN.",
+    "aspects": []
+  },
+  {
+    "id": "867",
+    "text": "It started out getting hot after only a few months.",
+    "aspects": []
+  },
+  {
+    "id": "70",
+    "text": "It fires up in the morning in less than 30 seconds and I have never had any issues with it freezing.",
+    "aspects": [
+      {
+        "term": "fires up",
+        "polarity": "positive",
+        "from": 3,
+        "to": 11
+      }
+    ]
+  },
+  {
+    "id": "2775",
+    "text": "Sells for the same as a netbook without sacrificing size.",
+    "aspects": [
+      {
+        "term": "size",
+        "polarity": "positive",
+        "from": 52,
+        "to": 56
+      }
+    ]
+  },
+  {
+    "id": "1651",
+    "text": "And the warranty on this macbook pro can last up to 5 years or 1000 battery recharge cycles.",
+    "aspects": [
+      {
+        "term": "warranty",
+        "polarity": "positive",
+        "from": 8,
+        "to": 16
+      }
+    ]
+  },
+  {
+    "id": "176",
+    "text": "Currently if I use the laptop I can't sit it on my lap because it will burn my legs.",
+    "aspects": []
+  },
+  {
+    "id": "1155",
+    "text": "I can't even turn it off.",
+    "aspects": []
+  },
+  {
+    "id": "2766",
+    "text": "I did think it had a camera because that was one of my requirements, but forgot to check in the specifications on this one before I purchased.",
+    "aspects": [
+      {
+        "term": "camera",
+        "polarity": "neutral",
+        "from": 21,
+        "to": 27
+      },
+      {
+        "term": "specifications",
+        "polarity": "neutral",
+        "from": 96,
+        "to": 110
+      }
+    ]
+  },
+  {
+    "id": "1176",
+    "text": "After years of using PCs, a new Mac user is basically forced to re-learn how to use a computer.",
+    "aspects": []
+  },
+  {
+    "id": "2490",
+    "text": "2nd Best computer in the world only one way this computer might become the best is that it needs to upgreade patches to make less easier for people to hack into",
+    "aspects": [
+      {
+        "term": "patches",
+        "polarity": "negative",
+        "from": 110,
+        "to": 117
+      }
+    ]
+  },
+  {
+    "id": "2784",
+    "text": "It was not clear that the Microsoft Student Edition that was loaded on the computer, was a six month trial.",
+    "aspects": [
+      {
+        "term": "Microsoft Student Edition",
+        "polarity": "negative",
+        "from": 26,
+        "to": 51
+      }
+    ]
+  },
+  {
+    "id": "2235",
+    "text": "also it comes with very useful applications like iphoto that it is the best photo application i have ever had",
+    "aspects": [
+      {
+        "term": "applications",
+        "polarity": "positive",
+        "from": 31,
+        "to": 43
+      },
+      {
+        "term": "iphoto",
+        "polarity": "positive",
+        "from": 49,
+        "to": 55
+      },
+      {
+        "term": "photo application",
+        "polarity": "positive",
+        "from": 76,
+        "to": 93
+      }
+    ]
+  },
+  {
+    "id": "3012",
+    "text": "This is my second MacBook.",
+    "aspects": []
+  },
+  {
+    "id": "2219",
+    "text": "The touchpad is very intuitive, so much so that I never want to use buttons to click again!",
+    "aspects": [
+      {
+        "term": "touchpad",
+        "polarity": "positive",
+        "from": 4,
+        "to": 12
+      },
+      {
+        "term": "buttons",
+        "polarity": "neutral",
+        "from": 68,
+        "to": 75
+      }
+    ]
+  },
+  {
+    "id": "518",
+    "text": "It was just one problem after another for me, and that's reason we had forked out so much money was so we wouldn't have anything to worry about.",
+    "aspects": []
+  },
+  {
+    "id": "1921",
+    "text": "Programs would crash all the time, and it turned out to be a very unstable, unreliable laptop for me.",
+    "aspects": [
+      {
+        "term": "Programs",
+        "polarity": "negative",
+        "from": 0,
+        "to": 8
+      }
+    ]
+  },
+  {
+    "id": "386",
+    "text": "The screen is very large and crystal clear with amazing colors and resolution.",
+    "aspects": [
+      {
+        "term": "screen",
+        "polarity": "positive",
+        "from": 4,
+        "to": 10
+      },
+      {
+        "term": "colors",
+        "polarity": "positive",
+        "from": 56,
+        "to": 62
+      },
+      {
+        "term": "resolution",
+        "polarity": "positive",
+        "from": 67,
+        "to": 77
+      }
+    ]
+  },
+  {
+    "id": "2330",
+    "text": "(I'm an excellent touch typist, and my hands are very sensitive, too.",
+    "aspects": []
+  },
+  {
+    "id": "3054",
+    "text": "If you already own a 2009, 2010, or early 2011 model, you should wait until the next update.",
+    "aspects": []
+  },
+  {
+    "id": "978",
+    "text": "I have the A65 - right now it's a paperweight.",
+    "aspects": []
+  },
+  {
+    "id": "1640",
+    "text": "And in 6 months, there have been no freezing up and no blue, purple, black or any other type of screen.",
+    "aspects": []
+  },
+  {
+    "id": "214",
+    "text": "Keyboard good sized and wasy to use.",
+    "aspects": [
+      {
+        "term": "Keyboard",
+        "polarity": "positive",
+        "from": 0,
+        "to": 8
+      },
+      {
+        "term": "use",
+        "polarity": "positive",
+        "from": 32,
+        "to": 35
+      }
+    ]
+  },
+  {
+    "id": "597",
+    "text": "The iLife software that comes with the computer is so simple to use and produces a great finished product.",
+    "aspects": [
+      {
+        "term": "iLife software",
+        "polarity": "positive",
+        "from": 4,
+        "to": 18
+      },
+      {
+        "term": "use",
+        "polarity": "positive",
+        "from": 64,
+        "to": 67
+      }
+    ]
+  },
+  {
+    "id": "540",
+    "text": "The service tech said he had tried to duplicate the damage and wasn't able to recreate it therefore it had to be their defect.",
+    "aspects": [
+      {
+        "term": "service tech",
+        "polarity": "negative",
+        "from": 4,
+        "to": 16
+      }
+    ]
+  },
+  {
+    "id": "490",
+    "text": "But Sony said we could send it back and be charged for adding the bluetooth an additional seventy something dollars.",
+    "aspects": [
+      {
+        "term": "adding the bluetooth",
+        "polarity": "negative",
+        "from": 55,
+        "to": 75
+      }
+    ]
+  },
+  {
+    "id": "516",
+    "text": "Apparently they're not special anymore .",
+    "aspects": []
+  },
+  {
+    "id": "805",
+    "text": "*IF YOU ARE LOOKING FOR A GOOD LAPTOP, THIS IS NOT IT!",
+    "aspects": []
+  },
+  {
+    "id": "14",
+    "text": "Not too much \"junk\" software to remove.",
+    "aspects": [
+      {
+        "term": "software",
+        "polarity": "positive",
+        "from": 20,
+        "to": 28
+      }
+    ]
+  },
+  {
+    "id": "92",
+    "text": "The machine is slow to boot up and occasionally crashes completely.",
+    "aspects": [
+      {
+        "term": "boot up",
+        "polarity": "negative",
+        "from": 23,
+        "to": 30
+      }
+    ]
+  },
+  {
+    "id": "2708",
+    "text": "The start menu is not the easiest thing to navigate due to the stacking.",
+    "aspects": [
+      {
+        "term": "start menu",
+        "polarity": "negative",
+        "from": 4,
+        "to": 14
+      },
+      {
+        "term": "navigate",
+        "polarity": "negative",
+        "from": 43,
+        "to": 51
+      }
+    ]
+  },
+  {
+    "id": "1926",
+    "text": "Again in February my computer completely failed to the point that it could not load Windows so I contacted Acer to get it fixed thru my Warrenty and it took about 3 days fighting on the phone with agents and it seemed as though NONE of them spoke English.",
+    "aspects": [
+      {
+        "term": "Windows",
+        "polarity": "neutral",
+        "from": 84,
+        "to": 91
+      },
+      {
+        "term": "Warrenty",
+        "polarity": "neutral",
+        "from": 136,
+        "to": 144
+      },
+      {
+        "term": "agents",
+        "polarity": "negative",
+        "from": 197,
+        "to": 203
+      }
+    ]
+  },
+  {
+    "id": "2040",
+    "text": "I was psyched.",
+    "aspects": []
+  },
+  {
+    "id": "2707",
+    "text": "Would like more trendy, high tech features.",
+    "aspects": [
+      {
+        "term": "features",
+        "polarity": "negative",
+        "from": 34,
+        "to": 42
+      }
+    ]
+  },
+  {
+    "id": "1269",
+    "text": "We did not even have it a year.",
+    "aspects": []
+  },
+  {
+    "id": "827",
+    "text": "I'm a professional consultant, and a client needed work on her machine.",
+    "aspects": []
+  },
+  {
+    "id": "465",
+    "text": "They are asking me to ship the unit back to fix it at their site.",
+    "aspects": []
+  },
+  {
+    "id": "964",
+    "text": "seriously why haven't they just replaced it by now.",
+    "aspects": []
+  },
+  {
+    "id": "987",
+    "text": "This thing is a lemon.",
+    "aspects": []
+  },
+  {
+    "id": "2655",
+    "text": "Great product by Apple with the new great looking design.",
+    "aspects": [
+      {
+        "term": "design",
+        "polarity": "positive",
+        "from": 50,
+        "to": 56
+      }
+    ]
+  },
+  {
+    "id": "285",
+    "text": "It doesnt work worth a damn.",
+    "aspects": [
+      {
+        "term": "work",
+        "polarity": "negative",
+        "from": 10,
+        "to": 14
+      }
+    ]
+  },
+  {
+    "id": "787",
+    "text": "I can guarantee this will be the last Dell I will ever purchase!",
+    "aspects": []
+  },
+  {
+    "id": "2025",
+    "text": "I hate it.",
+    "aspects": []
+  },
+  {
+    "id": "1335",
+    "text": "However, this will be my last as well.",
+    "aspects": []
+  },
+  {
+    "id": "746",
+    "text": "No, tey don't even support their own bios and it \"could be a problem with the bios\" How can a company that makes a fairly decent product get away with such insanity??!!",
+    "aspects": [
+      {
+        "term": "bios",
+        "polarity": "negative",
+        "from": 37,
+        "to": 41
+      },
+      {
+        "term": "bios",
+        "polarity": "negative",
+        "from": 78,
+        "to": 82
+      }
+    ]
+  },
+  {
+    "id": "2693",
+    "text": "This laptop is very large and barely fits in any carrying cases.",
+    "aspects": []
+  },
+  {
+    "id": "2899",
+    "text": "I will stack it up against laptops that cost twice as much any day.",
+    "aspects": [
+      {
+        "term": "cost",
+        "polarity": "neutral",
+        "from": 40,
+        "to": 44
+      }
+    ]
+  },
+  {
+    "id": "2696",
+    "text": "I would like to have volume buttons rather than the adjustment that is on the front.",
+    "aspects": [
+      {
+        "term": "volume buttons",
+        "polarity": "negative",
+        "from": 21,
+        "to": 35
+      }
+    ]
+  },
+  {
+    "id": "2468",
+    "text": "This unit is not.",
+    "aspects": []
+  },
+  {
+    "id": "1289",
+    "text": "So, I paid a visit to LG notebook service center at Alexandra Road, hoping they can make the hinge tighter.",
+    "aspects": [
+      {
+        "term": "LG notebook service center",
+        "polarity": "neutral",
+        "from": 22,
+        "to": 48
+      },
+      {
+        "term": "hinge",
+        "polarity": "negative",
+        "from": 93,
+        "to": 98
+      }
+    ]
+  },
+  {
+    "id": "1571",
+    "text": "Very satisfied.",
+    "aspects": []
+  },
+  {
+    "id": "148",
+    "text": "I really don't like it, but I am stuck.",
+    "aspects": []
+  },
+  {
+    "id": "1006",
+    "text": "I'm now trying to decide on another Dell model.",
+    "aspects": []
+  },
+  {
+    "id": "1725",
+    "text": "My MacBook is probably the best investment I have ever made.",
+    "aspects": []
+  },
+  {
+    "id": "469",
+    "text": "I gave it to my daughter because I just hated the screen, hated that it had no cd drive to at least play cd's when I wanted to listen to music and do schoolwork.",
+    "aspects": [
+      {
+        "term": "screen",
+        "polarity": "negative",
+        "from": 50,
+        "to": 56
+      },
+      {
+        "term": "cd drive",
+        "polarity": "negative",
+        "from": 79,
+        "to": 87
+      }
+    ]
+  },
+  {
+    "id": "1680",
+    "text": "Mom, Dad, Brother, sister, You name it!",
+    "aspects": []
+  },
+  {
+    "id": "980",
+    "text": "First it burned or fused the power adapter plug.",
+    "aspects": [
+      {
+        "term": "power adapter plug",
+        "polarity": "negative",
+        "from": 29,
+        "to": 47
+      }
+    ]
+  },
+  {
+    "id": "2283",
+    "text": "Very fast and efficient!",
+    "aspects": []
+  },
+  {
+    "id": "615",
+    "text": "-Estimated time to fix it: 10 working days or less.",
+    "aspects": []
+  },
+  {
+    "id": "2480",
+    "text": "Being virus-resistant is a huge plus.",
+    "aspects": []
+  },
+  {
+    "id": "2151",
+    "text": "The computer was delivered as promised.",
+    "aspects": []
+  },
+  {
+    "id": "1355",
+    "text": "Runs Hot I thought we were paying for quality in our decision to buy an Apple product.",
+    "aspects": [
+      {
+        "term": "quality",
+        "polarity": "negative",
+        "from": 39,
+        "to": 46
+      }
+    ]
+  },
+  {
+    "id": "437",
+    "text": "Its been a year and am still waiting to see what there going to do about my laptop.",
+    "aspects": []
+  },
+  {
+    "id": "1301",
+    "text": "and then, a guy came out to serve me instead.",
+    "aspects": []
+  },
+  {
+    "id": "2600",
+    "text": "After having two PC laptops die with in the past 3 years, I was led to the Apple display at Best Buy by the sleek design and promise of less tech issues.",
+    "aspects": [
+      {
+        "term": "design",
+        "polarity": "positive",
+        "from": 114,
+        "to": 120
+      },
+      {
+        "term": "tech issues",
+        "polarity": "positive",
+        "from": 141,
+        "to": 152
+      }
+    ]
+  },
+  {
+    "id": "1664",
+    "text": "My friends are in awe every time they come over!",
+    "aspects": []
+  },
+  {
+    "id": "1980",
+    "text": "I know that ASUS is known for making motherboards, but this is the worst computer experience that I have ever had.",
+    "aspects": [
+      {
+        "term": "motherboards",
+        "polarity": "neutral",
+        "from": 37,
+        "to": 49
+      }
+    ]
+  },
+  {
+    "id": "2014",
+    "text": "It has been nothing but trouble from the time we bought it.",
+    "aspects": []
+  },
+  {
+    "id": "1293",
+    "text": "She told me flatly, \"It's like that one.",
+    "aspects": []
+  },
+  {
+    "id": "1265",
+    "text": "We purchase the Dell XPS several years ago for my home business.",
+    "aspects": []
+  },
+  {
+    "id": "2056",
+    "text": "Have returned that laptop unused.",
+    "aspects": []
+  },
+  {
+    "id": "749",
+    "text": "This netbook went bad on me after 3 days.",
+    "aspects": []
+  },
+  {
+    "id": "2891",
+    "text": "WOULD PAY MORE FOR IT IF I HAD TOO!",
+    "aspects": []
+  },
+  {
+    "id": "1628",
+    "text": "I wanted to spend around $700 to $800 so I was directed to a nice looking HP Laptop.",
+    "aspects": []
+  },
+  {
+    "id": "1308",
+    "text": "The guy then said that if I insist on having the hinge tightened, they can do it for me but I have to accept the condition after the \"repair\".",
+    "aspects": [
+      {
+        "term": "hinge",
+        "polarity": "neutral",
+        "from": 49,
+        "to": 54
+      }
+    ]
+  },
+  {
+    "id": "2776",
+    "text": "My favorite part of this computer is that it has a vga port so I can connect it to a bigger screen.",
+    "aspects": [
+      {
+        "term": "vga port",
+        "polarity": "positive",
+        "from": 51,
+        "to": 59
+      },
+      {
+        "term": "screen",
+        "polarity": "neutral",
+        "from": 92,
+        "to": 98
+      }
+    ]
+  },
+  {
+    "id": "3011",
+    "text": "Great OS, fabulous improvements to the existing line bumping up the processor speed and adding the thunderbolt port.",
+    "aspects": [
+      {
+        "term": "OS",
+        "polarity": "positive",
+        "from": 6,
+        "to": 8
+      },
+      {
+        "term": "processor speed",
+        "polarity": "positive",
+        "from": 68,
+        "to": 83
+      },
+      {
+        "term": "thunderbolt port",
+        "polarity": "positive",
+        "from": 99,
+        "to": 115
+      }
+    ]
+  },
+  {
+    "id": "334",
+    "text": "It's also very capable of doing moderate video editing (although you may need the performance boost of the larger MacBook Pros for heavy duty mobile video editing).",
+    "aspects": [
+      {
+        "term": "video editing",
+        "polarity": "positive",
+        "from": 41,
+        "to": 54
+      },
+      {
+        "term": "performance",
+        "polarity": "negative",
+        "from": 82,
+        "to": 93
+      },
+      {
+        "term": "mobile video editing",
+        "polarity": "neutral",
+        "from": 142,
+        "to": 162
+      }
+    ]
+  },
+  {
+    "id": "2771",
+    "text": "So think about factoring those things in when you purchase.",
+    "aspects": []
+  },
+  {
+    "id": "914",
+    "text": "A coupla months later, they change my hard drive.",
+    "aspects": [
+      {
+        "term": "hard drive",
+        "polarity": "negative",
+        "from": 38,
+        "to": 48
+      }
+    ]
+  },
+  {
+    "id": "3032",
+    "text": "This ain't it.",
+    "aspects": []
+  },
+  {
+    "id": "2774",
+    "text": "Thank you.",
+    "aspects": []
+  },
+  {
+    "id": "2609",
+    "text": "I do everything on this computer - check email, facebook, shop, check blogs, write papers, listen to music, and we even watch all of our movies on it since we do not have a tv.",
+    "aspects": []
+  },
+  {
+    "id": "2399",
+    "text": "she can't tell the difference between it and her regular desktop system.",
+    "aspects": []
+  },
+  {
+    "id": "607",
+    "text": "tons of bloatware and junk programs.",
+    "aspects": [
+      {
+        "term": "programs",
+        "polarity": "negative",
+        "from": 27,
+        "to": 35
+      }
+    ]
+  },
+  {
+    "id": "2903",
+    "text": "without having to have extra equipment and/or complicated routes to take to be able to do so.",
+    "aspects": []
+  },
+  {
+    "id": "2080",
+    "text": "Even though it is running Snow Leopard, 2.4 GHz C2D is a bit of an antiquated CPU and thus the occasional spinning wheel would appear when running Office Mac applications such as Word or Excel.",
+    "aspects": [
+      {
+        "term": "Snow Leopard",
+        "polarity": "positive",
+        "from": 26,
+        "to": 38
+      },
+      {
+        "term": "CPU",
+        "polarity": "negative",
+        "from": 78,
+        "to": 81
+      },
+      {
+        "term": "Office Mac applications",
+        "polarity": "negative",
+        "from": 147,
+        "to": 170
+      },
+      {
+        "term": "Word",
+        "polarity": "negative",
+        "from": 179,
+        "to": 183
+      },
+      {
+        "term": "Excel",
+        "polarity": "negative",
+        "from": 187,
+        "to": 192
+      },
+      {
+        "term": "spinning wheel",
+        "polarity": "negative",
+        "from": 106,
+        "to": 120
+      }
+    ]
+  },
+  {
+    "id": "1915",
+    "text": "Best Buy ended up junking the computer and giving me a replacement computer.",
+    "aspects": []
+  },
+  {
+    "id": "76",
+    "text": "I even got my teenage son one, because of the features that it offers, like, iChat, Photobooth, garage band and more!",
+    "aspects": [
+      {
+        "term": "features",
+        "polarity": "positive",
+        "from": 46,
+        "to": 54
+      },
+      {
+        "term": "iChat",
+        "polarity": "positive",
+        "from": 77,
+        "to": 82
+      },
+      {
+        "term": "Photobooth",
+        "polarity": "positive",
+        "from": 84,
+        "to": 94
+      },
+      {
+        "term": "garage band",
+        "polarity": "positive",
+        "from": 96,
+        "to": 107
+      }
+    ]
+  },
+  {
+    "id": "628",
+    "text": "*4 weeks after giving the computer for repair*-Annoyed at MacHouse Amsterdam, decided to send complaint email to Apple.",
+    "aspects": []
+  },
+  {
+    "id": "1429",
+    "text": "Everything is falling apart internally and externally.",
+    "aspects": []
+  },
+  {
+    "id": "1686",
+    "text": "Another thing I might add is the battery life is excellent.",
+    "aspects": [
+      {
+        "term": "battery life",
+        "polarity": "positive",
+        "from": 33,
+        "to": 45
+      }
+    ]
+  },
+  {
+    "id": "1610",
+    "text": "My macbook is so much better looking and so thin!",
+    "aspects": [
+      {
+        "term": "looking",
+        "polarity": "positive",
+        "from": 29,
+        "to": 36
+      }
+    ]
+  },
+  {
+    "id": "650",
+    "text": "-Stay away from Apple, or hope you laptop does not break down.",
+    "aspects": []
+  },
+  {
+    "id": "955",
+    "text": "It was about six months later when the overheating problem started again, to the point it felt like fire on the bottom of the machine!",
+    "aspects": []
+  },
+  {
+    "id": "2121",
+    "text": "They also use two totally different operating systems.",
+    "aspects": [
+      {
+        "term": "operating systems",
+        "polarity": "neutral",
+        "from": 36,
+        "to": 53
+      }
+    ]
+  },
+  {
+    "id": "1465",
+    "text": "It's the most wonderful thing in the entire world.",
+    "aspects": []
+  },
+  {
+    "id": "1446",
+    "text": "When I called Toshiba, they would not do anything and even tried to charge me $35 for the phone call, even though they didn't offer any technical support.",
+    "aspects": [
+      {
+        "term": "technical support",
+        "polarity": "negative",
+        "from": 136,
+        "to": 153
+      }
+    ]
+  },
+  {
+    "id": "539",
+    "text": "HP said I had done the damage.",
+    "aspects": []
+  },
+  {
+    "id": "1218",
+    "text": "Summary: Dont buy HP.",
+    "aspects": []
+  },
+  {
+    "id": "782",
+    "text": "They sent me a replacement part and without informing me are requiring that I return it within 15 days or contact them and let them know the broken part will be returned later.",
+    "aspects": []
+  },
+  {
+    "id": "598",
+    "text": "I highly recommend this product!",
+    "aspects": []
+  },
+  {
+    "id": "2991",
+    "text": "Battery life needs more life.",
+    "aspects": [
+      {
+        "term": "Battery life",
+        "polarity": "negative",
+        "from": 0,
+        "to": 12
+      }
+    ]
+  },
+  {
+    "id": "296",
+    "text": "Yes, a Mac is much more money than the average laptop out there, but there is no comparison in style, speed and just cool factor.",
+    "aspects": [
+      {
+        "term": "style",
+        "polarity": "positive",
+        "from": 95,
+        "to": 100
+      },
+      {
+        "term": "speed",
+        "polarity": "positive",
+        "from": 102,
+        "to": 107
+      }
+    ]
+  },
+  {
+    "id": "641",
+    "text": "-I give up on my data, I just want a computer reasonably fast...",
+    "aspects": []
+  },
+  {
+    "id": "1171",
+    "text": "I chose the iBookG4, a laptop that is an attractive computer with a large screen big enough to please anyone.",
+    "aspects": [
+      {
+        "term": "screen",
+        "polarity": "positive",
+        "from": 74,
+        "to": 80
+      }
+    ]
+  },
+  {
+    "id": "1217",
+    "text": "So buyer beware when buying Toshiba",
+    "aspects": []
+  },
+  {
+    "id": "2534",
+    "text": "But the machine is awesome and iLife is great and I love Snow Leopard X.",
+    "aspects": [
+      {
+        "term": "iLife",
+        "polarity": "positive",
+        "from": 31,
+        "to": 36
+      },
+      {
+        "term": "Snow Leopard X",
+        "polarity": "positive",
+        "from": 57,
+        "to": 71
+      }
+    ]
+  },
+  {
+    "id": "2676",
+    "text": "\" This isn't a big deal, I haven't noticed the issue with DVDs or other media, only through USB output.",
+    "aspects": [
+      {
+        "term": "USB output",
+        "polarity": "negative",
+        "from": 92,
+        "to": 102
+      }
+    ]
+  },
+  {
+    "id": "1188",
+    "text": "Even set at the highest level, the computer sacrifices its queen every time.",
+    "aspects": []
+  },
+  {
+    "id": "2757",
+    "text": "I also love the design, the looks, the feel, and the my toshiba feature is wonderfull.",
+    "aspects": [
+      {
+        "term": "design",
+        "polarity": "positive",
+        "from": 16,
+        "to": 22
+      },
+      {
+        "term": "looks",
+        "polarity": "positive",
+        "from": 28,
+        "to": 33
+      },
+      {
+        "term": "feel",
+        "polarity": "positive",
+        "from": 39,
+        "to": 43
+      },
+      {
+        "term": "my toshiba feature",
+        "polarity": "positive",
+        "from": 53,
+        "to": 71
+      }
+    ]
+  },
+  {
+    "id": "1929",
+    "text": "My laptop worked again for just a while before I started having issues AGAIN.",
+    "aspects": []
+  },
+  {
+    "id": "2272",
+    "text": "We also use Paralles so we can run virtual machines of Windows XP Professional, Windows 7 Home Premium, Windows Server Enterprise 2003, and Windows Server 2008 Enterprise.",
+    "aspects": [
+      {
+        "term": "Paralles",
+        "polarity": "neutral",
+        "from": 12,
+        "to": 20
+      },
+      {
+        "term": "Windows XP Professional",
+        "polarity": "neutral",
+        "from": 55,
+        "to": 78
+      },
+      {
+        "term": "Windows 7 Home Premium",
+        "polarity": "neutral",
+        "from": 80,
+        "to": 102
+      },
+      {
+        "term": "Windows Server Enterprise 2003",
+        "polarity": "neutral",
+        "from": 104,
+        "to": 134
+      },
+      {
+        "term": "Windows Server 2008 Enterprise",
+        "polarity": "neutral",
+        "from": 140,
+        "to": 170
+      }
+    ]
+  },
+  {
+    "id": "2778",
+    "text": "The screen is a little glary, and I hated the clicking buttons, but I got used to them.",
+    "aspects": [
+      {
+        "term": "screen",
+        "polarity": "negative",
+        "from": 4,
+        "to": 10
+      },
+      {
+        "term": "clicking buttons",
+        "polarity": "negative",
+        "from": 46,
+        "to": 62
+      }
+    ]
+  },
+  {
+    "id": "2617",
+    "text": "It really is perfect for work and play.",
+    "aspects": [
+      {
+        "term": "play",
+        "polarity": "positive",
+        "from": 34,
+        "to": 38
+      },
+      {
+        "term": "work",
+        "polarity": "positive",
+        "from": 25,
+        "to": 29
+      }
+    ]
+  },
+  {
+    "id": "1389",
+    "text": "You will regret it if you buy any dell.",
+    "aspects": []
+  },
+  {
+    "id": "2665",
+    "text": "WILL NOT EVERY BUY ANOTHER--------LOU",
+    "aspects": []
+  },
+  {
+    "id": "1137",
+    "text": "IT IS TRASH!",
+    "aspects": []
+  },
+  {
+    "id": "2865",
+    "text": "The feature are good enough for what I need.",
+    "aspects": [
+      {
+        "term": "feature",
+        "polarity": "positive",
+        "from": 4,
+        "to": 11
+      }
+    ]
+  },
+  {
+    "id": "816",
+    "text": "When the computer has been on for several minutes, it will occasionaly just go off by itself.",
+    "aspects": []
+  },
+  {
+    "id": "996",
+    "text": "On the twelfth day that I had the notebook, I decided to go to Dell's website and update it.",
+    "aspects": []
+  },
+  {
+    "id": "3",
+    "text": "It's so nice to look at and the keys are easy to type with.",
+    "aspects": [
+      {
+        "term": "keys",
+        "polarity": "positive",
+        "from": 32,
+        "to": 36
+      },
+      {
+        "term": "look",
+        "polarity": "positive",
+        "from": 16,
+        "to": 20
+      }
+    ]
+  },
+  {
+    "id": "526",
+    "text": "It caught a virus that completely wiped out my hard drive in a matter of hours.",
+    "aspects": [
+      {
+        "term": "hard drive",
+        "polarity": "negative",
+        "from": 47,
+        "to": 57
+      }
+    ]
+  },
+  {
+    "id": "1462",
+    "text": "while it was barely a bargin in the begining, i would never purchase another dell and would not recomend the dell brand to others.",
+    "aspects": []
+  },
+  {
+    "id": "772",
+    "text": "Was searching online for a power supply when I found this site.",
+    "aspects": [
+      {
+        "term": "power supply",
+        "polarity": "neutral",
+        "from": 27,
+        "to": 39
+      }
+    ]
+  },
+  {
+    "id": "2314",
+    "text": "Applications open in seconds and there are no lags, hiccups or awkward moments when you wonder whether your computer is out for tea.",
+    "aspects": [
+      {
+        "term": "Applications",
+        "polarity": "positive",
+        "from": 0,
+        "to": 12
+      }
+    ]
+  },
+  {
+    "id": "1593",
+    "text": "Bought for my daughter to take for starting college this fall - she has been on it non-stop ever since \"learning how to use it\".",
+    "aspects": []
+  },
+  {
+    "id": "1618",
+    "text": "I now travel with this laptop and my work PC.",
+    "aspects": []
+  },
+  {
+    "id": "1897",
+    "text": "I was very excited because this was my first personal computer and I was purchasing it with my OWN money I had recieved from graduation presents.",
+    "aspects": []
+  },
+  {
+    "id": "2819",
+    "text": "Aside from the trial software and the short battery life, lack of a webcam, its great.",
+    "aspects": [
+      {
+        "term": "trial software",
+        "polarity": "negative",
+        "from": 15,
+        "to": 29
+      },
+      {
+        "term": "battery life",
+        "polarity": "negative",
+        "from": 44,
+        "to": 56
+      },
+      {
+        "term": "webcam",
+        "polarity": "negative",
+        "from": 68,
+        "to": 74
+      }
+    ]
+  },
+  {
+    "id": "1672",
+    "text": "It doesn't bother me though.",
+    "aspects": []
+  },
+  {
+    "id": "1880",
+    "text": "When I am next to my router on my HP I get full service, on my Eee PC I get 3 bars.",
+    "aspects": [
+      {
+        "term": "full service",
+        "polarity": "neutral",
+        "from": 43,
+        "to": 55
+      }
+    ]
+  },
+  {
+    "id": "267",
+    "text": "The machine has a bluray player the book has no mention of it or how to connect it to your HDTV.",
+    "aspects": [
+      {
+        "term": "bluray player",
+        "polarity": "neutral",
+        "from": 18,
+        "to": 31
+      },
+      {
+        "term": "book",
+        "polarity": "negative",
+        "from": 36,
+        "to": 40
+      }
+    ]
+  },
+  {
+    "id": "2854",
+    "text": "Then just the other day, my left \"mouse\" button snapped!",
+    "aspects": [
+      {
+        "term": "left \"mouse\" button",
+        "polarity": "negative",
+        "from": 28,
+        "to": 47
+      }
+    ]
+  },
+  {
+    "id": "2471",
+    "text": "Suffice it to say, my MacBook Pro keeps me going with its long battery life and blazing speed.",
+    "aspects": [
+      {
+        "term": "battery life",
+        "polarity": "positive",
+        "from": 63,
+        "to": 75
+      },
+      {
+        "term": "speed",
+        "polarity": "positive",
+        "from": 88,
+        "to": 93
+      }
+    ]
+  },
+  {
+    "id": "136",
+    "text": "it is hard to fix and makes it a hassle to own one.",
+    "aspects": []
+  },
+  {
+    "id": "203",
+    "text": "Everything was up and running within 15 minutes of unboxing.",
+    "aspects": []
+  },
+  {
+    "id": "510",
+    "text": "They sent out a Sony 'Certified' technician.",
+    "aspects": [
+      {
+        "term": "Sony 'Certified' technician",
+        "polarity": "neutral",
+        "from": 16,
+        "to": 43
+      }
+    ]
+  },
+  {
+    "id": "1343",
+    "text": "But my blog is read by my friends and search engine visitors.",
+    "aspects": []
+  },
+  {
+    "id": "417",
+    "text": "I had to call Apple 19 times (each time 40 to 75 minutes on the phone), and take it to their store for evaluations, and diagnostics, 5 times.",
+    "aspects": []
+  },
+  {
+    "id": "2274",
+    "text": "We use the built in tools often, iTunes is open nearly every day and works great with my iPhone.",
+    "aspects": [
+      {
+        "term": "built in tools",
+        "polarity": "neutral",
+        "from": 11,
+        "to": 25
+      },
+      {
+        "term": "iTunes",
+        "polarity": "positive",
+        "from": 33,
+        "to": 39
+      }
+    ]
+  },
+  {
+    "id": "2218",
+    "text": "Can't wait until I go on vacation and take it with me.",
+    "aspects": []
+  },
+  {
+    "id": "2883",
+    "text": "I droped this once from thetable when my baby girl grabed me one day and IT is still working with NO issues!",
+    "aspects": []
+  },
+  {
+    "id": "2276",
+    "text": "I connect a LaCie 2Big external drive via the firewire 800 interface, which is useful for Time Machine.",
+    "aspects": [
+      {
+        "term": "LaCie 2Big external drive",
+        "polarity": "neutral",
+        "from": 12,
+        "to": 37
+      },
+      {
+        "term": "firewire 800 interface",
+        "polarity": "positive",
+        "from": 46,
+        "to": 68
+      },
+      {
+        "term": "Time Machine",
+        "polarity": "neutral",
+        "from": 90,
+        "to": 102
+      }
+    ]
+  },
+  {
+    "id": "1213",
+    "text": "Summary: They played games with me for the warranty period.",
+    "aspects": [
+      {
+        "term": "warranty period",
+        "polarity": "negative",
+        "from": 43,
+        "to": 58
+      }
+    ]
+  },
+  {
+    "id": "142",
+    "text": "I never had this kind of quality issue with Dell (not to say Dell is that great), not with a brand new laptop.",
+    "aspects": [
+      {
+        "term": "quality",
+        "polarity": "negative",
+        "from": 25,
+        "to": 32
+      }
+    ]
+  },
+  {
+    "id": "1806",
+    "text": "This little netboook is helping me get work done!",
+    "aspects": []
+  },
+  {
+    "id": "1575",
+    "text": "I saved for this laptop for 3 months and I can tell you personally it was worth the wait.",
+    "aspects": []
+  },
+  {
+    "id": "2243",
+    "text": "It's wonderful for computer gaming.",
+    "aspects": [
+      {
+        "term": "gaming",
+        "polarity": "positive",
+        "from": 28,
+        "to": 34
+      }
+    ]
+  },
+  {
+    "id": "1745",
+    "text": "Though the picture, video, and music software is nowhere close to professional grade software Im used to (CS5) but does the job for beginner and even intermediate media designers.",
+    "aspects": [
+      {
+        "term": "music software",
+        "polarity": "negative",
+        "from": 31,
+        "to": 45
+      },
+      {
+        "term": "software",
+        "polarity": "positive",
+        "from": 85,
+        "to": 93
+      },
+      {
+        "term": "picture",
+        "polarity": "negative",
+        "from": 11,
+        "to": 18
+      },
+      {
+        "term": "video",
+        "polarity": "negative",
+        "from": 20,
+        "to": 25
+      }
+    ]
+  },
+  {
+    "id": "1936",
+    "text": "In early May I got it back and this time I only had it back for 1 day before it had a NEW issue so it was sent back in for the 6th time they \"expedited\" the repairs so I was only supposed to have to be without it for 3 days and it was supposed to be fixed, by a \"Senior Tech\".",
+    "aspects": [
+      {
+        "term": "Senior Tech",
+        "polarity": "negative",
+        "from": 263,
+        "to": 274
+      }
+    ]
+  },
+  {
+    "id": "1749",
+    "text": "Only other thing is that if you are using this for document creation Apple doesnt provide any kind of word processor (such as works for windows), but iwork is cheap compared to office.",
+    "aspects": [
+      {
+        "term": "iwork",
+        "polarity": "positive",
+        "from": 150,
+        "to": 155
+      },
+      {
+        "term": "office",
+        "polarity": "negative",
+        "from": 177,
+        "to": 183
+      },
+      {
+        "term": "word processor",
+        "polarity": "negative",
+        "from": 102,
+        "to": 116
+      },
+      {
+        "term": "windows",
+        "polarity": "neutral",
+        "from": 136,
+        "to": 143
+      },
+      {
+        "term": "document creation",
+        "polarity": "neutral",
+        "from": 51,
+        "to": 68
+      }
+    ]
+  },
+  {
+    "id": "2869",
+    "text": "I am very happy with this laptop.",
+    "aspects": []
+  },
+  {
+    "id": "2381",
+    "text": "still testing the battery life as i thought it would be better, but am very happy with the upgrade.",
+    "aspects": [
+      {
+        "term": "battery life",
+        "polarity": "negative",
+        "from": 18,
+        "to": 30
+      }
+    ]
+  },
+  {
+    "id": "1296",
+    "text": "She brought out 2 other identical netbooks and still insist that \"It is like that one\".",
+    "aspects": []
+  },
+  {
+    "id": "2419",
+    "text": "It is easy to go from one keyboard to another.",
+    "aspects": [
+      {
+        "term": "keyboard",
+        "polarity": "neutral",
+        "from": 26,
+        "to": 34
+      }
+    ]
+  },
+  {
+    "id": "2091",
+    "text": "One drawback, I wish the keys were backlit.",
+    "aspects": [
+      {
+        "term": "keys",
+        "polarity": "negative",
+        "from": 25,
+        "to": 29
+      }
+    ]
+  },
+  {
+    "id": "804",
+    "text": "I have had to take it to the geek squad guys to get it fixed because it has had viruses 3 times and i have not even had it for more then 4 months!",
+    "aspects": []
+  },
+  {
+    "id": "33",
+    "text": "It is held in place magnetically.",
+    "aspects": []
+  },
+  {
+    "id": "2454",
+    "text": "The one down side to it is that when I play a certin game on here, it tends to freeze up sometimes, but thats the only bad thing about this computer.",
+    "aspects": []
+  },
+  {
+    "id": "1175",
+    "text": "The laptop is relatively simple to use, though I bought Macs for Dummies, which is well worth $2",
+    "aspects": [
+      {
+        "term": "use",
+        "polarity": "positive",
+        "from": 35,
+        "to": 38
+      }
+    ]
+  },
+  {
+    "id": "1134",
+    "text": "I have had it 9 months and it is already a $250 loss.",
+    "aspects": []
+  },
+  {
+    "id": "300",
+    "text": "I run Dreamweaver, Final Cut Pro 7, Photoshop, Safari, Firefox, MSN Messenger and a few other applications constantly at the same time.",
+    "aspects": [
+      {
+        "term": "applications",
+        "polarity": "neutral",
+        "from": 94,
+        "to": 106
+      },
+      {
+        "term": "Dreamweaver",
+        "polarity": "neutral",
+        "from": 6,
+        "to": 17
+      },
+      {
+        "term": "Final Cut Pro 7",
+        "polarity": "neutral",
+        "from": 19,
+        "to": 34
+      },
+      {
+        "term": "Photoshop",
+        "polarity": "neutral",
+        "from": 36,
+        "to": 45
+      },
+      {
+        "term": "Safari",
+        "polarity": "neutral",
+        "from": 47,
+        "to": 53
+      },
+      {
+        "term": "Firefox",
+        "polarity": "neutral",
+        "from": 55,
+        "to": 62
+      },
+      {
+        "term": "MSN Messenger",
+        "polarity": "neutral",
+        "from": 64,
+        "to": 77
+      }
+    ]
+  },
+  {
+    "id": "1716",
+    "text": "There was a little difficulty doing the migration as the firewire cable system can't be used with the iBook.",
+    "aspects": [
+      {
+        "term": "firewire cable system",
+        "polarity": "negative",
+        "from": 57,
+        "to": 78
+      },
+      {
+        "term": "iBook",
+        "polarity": "neutral",
+        "from": 102,
+        "to": 107
+      }
+    ]
+  },
+  {
+    "id": "2390",
+    "text": "Speakers don't get that loud, but good enough.",
+    "aspects": [
+      {
+        "term": "Speakers",
+        "polarity": "neutral",
+        "from": 0,
+        "to": 8
+      }
+    ]
+  },
+  {
+    "id": "915",
+    "text": "A month or so ago, the freaking motherboard just died.",
+    "aspects": [
+      {
+        "term": "motherboard",
+        "polarity": "negative",
+        "from": 32,
+        "to": 43
+      }
+    ]
+  },
+  {
+    "id": "1190",
+    "text": "Maybe this is virus related, maybe not, but the computer has locked up many times, and on two occasions, the screen has simply gone black.",
+    "aspects": [
+      {
+        "term": "screen",
+        "polarity": "negative",
+        "from": 109,
+        "to": 115
+      }
+    ]
+  },
+  {
+    "id": "1654",
+    "text": "It's applications are terrific, including the replacements for Microsoft office.",
+    "aspects": [
+      {
+        "term": "applications",
+        "polarity": "positive",
+        "from": 5,
+        "to": 17
+      },
+      {
+        "term": "Microsoft office",
+        "polarity": "positive",
+        "from": 63,
+        "to": 79
+      }
+    ]
+  },
+  {
+    "id": "1681",
+    "text": "I don't know how I could ever live without my Qousmio.",
+    "aspects": []
+  },
+  {
+    "id": "129",
+    "text": "bought the first asus laptop in san francisco, returned it in santa maria, thinking it was just a problem with that computer.",
+    "aspects": []
+  },
+  {
+    "id": "1962",
+    "text": "It was heavy,bulky, and hard to carry because of the size.",
+    "aspects": [
+      {
+        "term": "size",
+        "polarity": "negative",
+        "from": 53,
+        "to": 57
+      }
+    ]
+  },
+  {
+    "id": "2520",
+    "text": "It is, however, very heavy.",
+    "aspects": []
+  },
+  {
+    "id": "2761",
+    "text": "It's even easy to hook up to other wireless networks.",
+    "aspects": [
+      {
+        "term": "hook up to other wireless networks",
+        "polarity": "positive",
+        "from": 18,
+        "to": 52
+      }
+    ]
+  },
+  {
+    "id": "2942",
+    "text": "I Love my new computer!",
+    "aspects": []
+  },
+  {
+    "id": "2726",
+    "text": "Couldnt not use it.",
+    "aspects": []
+  },
+  {
+    "id": "394",
+    "text": "The leather carrying case, keyboard and mouse arrived in two days from Memphis warehouse.",
+    "aspects": [
+      {
+        "term": "leather carrying case",
+        "polarity": "neutral",
+        "from": 4,
+        "to": 25
+      },
+      {
+        "term": "keyboard",
+        "polarity": "neutral",
+        "from": 27,
+        "to": 35
+      },
+      {
+        "term": "mouse",
+        "polarity": "neutral",
+        "from": 40,
+        "to": 45
+      }
+    ]
+  },
+  {
+    "id": "2212",
+    "text": "The applications are also very easy to find and maneuver, much easier than any other computer I have ever owned.",
+    "aspects": [
+      {
+        "term": "applications",
+        "polarity": "positive",
+        "from": 4,
+        "to": 16
+      }
+    ]
+  },
+  {
+    "id": "3037",
+    "text": "You will fall in love with it in no time.",
+    "aspects": []
+  },
+  {
+    "id": "2217",
+    "text": "Very small and portable I've had this netbook about 12 hrs now and It's better than expected.",
+    "aspects": []
+  },
+  {
+    "id": "557",
+    "text": "the apple pro notebook will not let you down.",
+    "aspects": []
+  },
+  {
+    "id": "2058",
+    "text": "I've been having endless problems since I bought the computer - only 1 month ago",
+    "aspects": []
+  },
+  {
+    "id": "768",
+    "text": "This was the 3rd day and part still had not been shipped.",
+    "aspects": [
+      {
+        "term": "shipped",
+        "polarity": "negative",
+        "from": 49,
+        "to": 56
+      }
+    ]
+  },
+  {
+    "id": "1431",
+    "text": "With in weeks of purchasing my computer is began to slow down.",
+    "aspects": []
+  },
+  {
+    "id": "3062",
+    "text": "The screen is nice and the images comes very clear, the keyboard and the fit just feels right.",
+    "aspects": [
+      {
+        "term": "screen",
+        "polarity": "positive",
+        "from": 4,
+        "to": 10
+      },
+      {
+        "term": "keyboard",
+        "polarity": "positive",
+        "from": 56,
+        "to": 64
+      },
+      {
+        "term": "fit",
+        "polarity": "positive",
+        "from": 73,
+        "to": 76
+      }
+    ]
+  },
+  {
+    "id": "294",
+    "text": "The new Macbook Pro 15 inch i7 is nothing short of amazing.",
+    "aspects": []
+  },
+  {
+    "id": "204",
+    "text": "The screen resolution was exactly what I was looking for.",
+    "aspects": [
+      {
+        "term": "screen resolution",
+        "polarity": "positive",
+        "from": 4,
+        "to": 21
+      }
+    ]
+  },
+  {
+    "id": "2626",
+    "text": "The switchable graphic card is pretty sweet when you want gaming on the laptop.",
+    "aspects": [
+      {
+        "term": "switchable graphic card",
+        "polarity": "positive",
+        "from": 4,
+        "to": 27
+      },
+      {
+        "term": "gaming",
+        "polarity": "neutral",
+        "from": 58,
+        "to": 64
+      }
+    ]
+  },
+  {
+    "id": "339",
+    "text": "Still, this laptop is perfect for all day use at school and work.",
+    "aspects": []
+  },
+  {
+    "id": "2868",
+    "text": "True quality at a great price!",
+    "aspects": [
+      {
+        "term": "quality",
+        "polarity": "positive",
+        "from": 5,
+        "to": 12
+      },
+      {
+        "term": "price",
+        "polarity": "positive",
+        "from": 24,
+        "to": 29
+      }
+    ]
+  },
+  {
+    "id": "1146",
+    "text": "Remember to do your research first before consider buying a toshiba product.",
+    "aspects": []
+  },
+  {
+    "id": "1196",
+    "text": "The Apple will run Internet Explorer, but at an amazingly slow rate.",
+    "aspects": [
+      {
+        "term": "Internet Explorer",
+        "polarity": "neutral",
+        "from": 19,
+        "to": 36
+      }
+    ]
+  },
+  {
+    "id": "2183",
+    "text": "In short, you could say your mac could become your best friend (no intention of replacing Rover your dog).",
+    "aspects": []
+  },
+  {
+    "id": "2093",
+    "text": "I love a \"pc\" but I was ready for a change and tired of the windows system.",
+    "aspects": [
+      {
+        "term": "windows system",
+        "polarity": "negative",
+        "from": 60,
+        "to": 74
+      }
+    ]
+  },
+  {
+    "id": "185",
+    "text": "In my house, HP is a nasty word.",
+    "aspects": []
+  },
+  {
+    "id": "2420",
+    "text": "They are about the same size keys.",
+    "aspects": [
+      {
+        "term": "keys",
+        "polarity": "neutral",
+        "from": 29,
+        "to": 33
+      }
+    ]
+  },
+  {
+    "id": "1426",
+    "text": "I was ready to take it back for a refund, but the Geek Squad camed through and pointed me in the right direction to get it fixed.",
+    "aspects": [
+      {
+        "term": "Geek Squad",
+        "polarity": "positive",
+        "from": 50,
+        "to": 60
+      }
+    ]
+  },
+  {
+    "id": "1786",
+    "text": "I was waiting for this model to be released since January, and have been holding off on buying a Macbook Pro until the new model came out.",
+    "aspects": []
+  },
+  {
+    "id": "2123",
+    "text": "It all just makes sense.",
+    "aspects": []
+  },
+  {
+    "id": "3019",
+    "text": "The Unibody construction is solid, sleek and beautiful.",
+    "aspects": [
+      {
+        "term": "Unibody construction",
+        "polarity": "positive",
+        "from": 4,
+        "to": 24
+      }
+    ]
+  },
+  {
+    "id": "2439",
+    "text": "I should have been more observant.",
+    "aspects": []
+  },
+  {
+    "id": "2911",
+    "text": "We now own two of these, identical.",
+    "aspects": []
+  },
+  {
+    "id": "2901",
+    "text": "I have found it very easy to use, very imformative, wonder alerts and tutorials making it very easy for someone like me who is not exactly technologically advanced to learn to use the various features and programs.",
+    "aspects": [
+      {
+        "term": "features",
+        "polarity": "positive",
+        "from": 192,
+        "to": 200
+      },
+      {
+        "term": "programs",
+        "polarity": "positive",
+        "from": 205,
+        "to": 213
+      },
+      {
+        "term": "use",
+        "polarity": "positive",
+        "from": 29,
+        "to": 32
+      }
+    ]
+  },
+  {
+    "id": "1840",
+    "text": "Not a bad laptop, it's a bit slow, but gets the job done.",
+    "aspects": []
+  },
+  {
+    "id": "2897",
+    "text": "One of the smartest thing I did was take my time to compare laptops before making my purchase.",
+    "aspects": []
+  },
+  {
+    "id": "2462",
+    "text": "It's just as fast with one program open as it is with sixteen open.",
+    "aspects": [
+      {
+        "term": "program",
+        "polarity": "neutral",
+        "from": 27,
+        "to": 34
+      }
+    ]
+  },
+  {
+    "id": "1271",
+    "text": "I should have kept my big, old HP.",
+    "aspects": []
+  },
+  {
+    "id": "2024",
+    "text": "I would never tell anyone to buy one either.",
+    "aspects": []
+  },
+  {
+    "id": "2295",
+    "text": "One of the wonderful things about Macs is that they are virus free.",
+    "aspects": []
+  },
+  {
+    "id": "1316",
+    "text": "The tech guy then said the service center does not do 1-to-1 exchange and I have to direct my concern to the \"sales\" team, which is the retail shop which I bought my netbook from.",
+    "aspects": [
+      {
+        "term": "service center",
+        "polarity": "negative",
+        "from": 27,
+        "to": 41
+      },
+      {
+        "term": "\"sales\" team",
+        "polarity": "negative",
+        "from": 109,
+        "to": 121
+      },
+      {
+        "term": "tech guy",
+        "polarity": "neutral",
+        "from": 4,
+        "to": 12
+      }
+    ]
+  },
+  {
+    "id": "2885",
+    "text": "I tell everyone I see out looking to get this or another Toshiba.",
+    "aspects": []
+  },
+  {
+    "id": "742",
+    "text": "The perfect notebook...",
+    "aspects": []
+  },
+  {
+    "id": "1100",
+    "text": "So, buyers beware!",
+    "aspects": []
+  },
+  {
+    "id": "2044",
+    "text": "I swear they design these things to go to crap after a year so you are stuck and have to buy a new one.",
+    "aspects": []
+  },
+  {
+    "id": "1209",
+    "text": "1st time they got it working the next 5 month they had me send it in.",
+    "aspects": []
+  },
+  {
+    "id": "143",
+    "text": "Very very disappointed!",
+    "aspects": []
+  },
+  {
+    "id": "2308",
+    "text": "The only objection I have is that after you buy it the windows 7 system is a starter and charges for the upgrade.",
+    "aspects": [
+      {
+        "term": "windows 7 system",
+        "polarity": "negative",
+        "from": 55,
+        "to": 71
+      }
+    ]
+  },
+  {
+    "id": "775",
+    "text": "Unless you want to be inconvenienced with a non working power supply which you can't find a replacement for because they made the attachment so small.",
+    "aspects": [
+      {
+        "term": "power supply",
+        "polarity": "negative",
+        "from": 56,
+        "to": 68
+      }
+    ]
+  },
+  {
+    "id": "501",
+    "text": "A lot of help they WEREN'T!",
+    "aspects": []
+  },
+  {
+    "id": "2977",
+    "text": "Laptops are usually used on the go, so why not give you a better battery?",
+    "aspects": [
+      {
+        "term": "battery",
+        "polarity": "negative",
+        "from": 65,
+        "to": 72
+      }
+    ]
+  },
+  {
+    "id": "62",
+    "text": "They should have included more memory on their computers if they knew Vista would run slowly.",
+    "aspects": [
+      {
+        "term": "memory",
+        "polarity": "negative",
+        "from": 31,
+        "to": 37
+      },
+      {
+        "term": "Vista",
+        "polarity": "negative",
+        "from": 70,
+        "to": 75
+      }
+    ]
+  },
+  {
+    "id": "1890",
+    "text": "Laptop was in new condition and operational, but for the audio problem when 1st sent for repair.",
+    "aspects": [
+      {
+        "term": "audio",
+        "polarity": "negative",
+        "from": 57,
+        "to": 62
+      }
+    ]
+  },
+  {
+    "id": "2604",
+    "text": "It makes sorting out all those photos on my digital camera a breeze, and organizing them by place, time taken, or sending them to an online print shop, or uploading them to Flickr or Facebook etc, is not hard at all.",
+    "aspects": []
+  },
+  {
+    "id": "2170",
+    "text": "Even so, I like playing online games, so it was wonderful that there is a feature where I can dualboot Windows.",
+    "aspects": [
+      {
+        "term": "feature",
+        "polarity": "positive",
+        "from": 74,
+        "to": 81
+      },
+      {
+        "term": "Windows",
+        "polarity": "positive",
+        "from": 103,
+        "to": 110
+      },
+      {
+        "term": "games",
+        "polarity": "neutral",
+        "from": 31,
+        "to": 36
+      }
+    ]
+  },
+  {
+    "id": "943",
+    "text": "They sent it off and within 2 weeks I had it back good as new.",
+    "aspects": []
+  },
+  {
+    "id": "1055",
+    "text": "Other Thoughts: Received replacement 16 Days later.",
+    "aspects": []
+  },
+  {
+    "id": "1788",
+    "text": "Still pretty pricey, but I've been putting off money for a while as a little Macbook Fund, and finally got to use it.",
+    "aspects": []
+  },
+  {
+    "id": "1923",
+    "text": "Eventually my battery wouldn't charge, so unless I had it plugged in it wouldn't even power on.",
+    "aspects": [
+      {
+        "term": "battery",
+        "polarity": "negative",
+        "from": 14,
+        "to": 21
+      }
+    ]
+  },
+  {
+    "id": "1696",
+    "text": "The size is perfect and I do not recomend anything bigger except for any person who can exceed the limited space it gives you.",
+    "aspects": [
+      {
+        "term": "size",
+        "polarity": "positive",
+        "from": 4,
+        "to": 8
+      },
+      {
+        "term": "space",
+        "polarity": "negative",
+        "from": 107,
+        "to": 112
+      }
+    ]
+  },
+  {
+    "id": "100",
+    "text": "I had of course bought a 3 year warranty, so I sent it in to be replaced and (almost 2 months later) the dv4 is what the sent me as a replacement.",
+    "aspects": [
+      {
+        "term": "3 year warranty",
+        "polarity": "neutral",
+        "from": 25,
+        "to": 40
+      }
+    ]
+  },
+  {
+    "id": "1807",
+    "text": "I can do pretty much 75% of what I do on my desktop on my kitchen table.",
+    "aspects": []
+  },
+  {
+    "id": "1712",
+    "text": "This was an update from an early MacBook Pro.",
+    "aspects": []
+  },
+  {
+    "id": "2255",
+    "text": "I'm glad I made the choice to switch and buy this MAC.",
+    "aspects": []
+  },
+  {
+    "id": "1115",
+    "text": "Other Thoughts: I love newegg, I recommend them to the world however this is just unacceptable.",
+    "aspects": []
+  },
+  {
+    "id": "2506",
+    "text": "I was originally concerned that I couldn't view work I had done in college on my Mac because of the PC formatting, but I was even more thrilled to learn of programs like iLife and iWork that allow you to convert your PC documents into readable files on Macs.",
+    "aspects": [
+      {
+        "term": "programs",
+        "polarity": "positive",
+        "from": 156,
+        "to": 164
+      },
+      {
+        "term": "iLife",
+        "polarity": "positive",
+        "from": 170,
+        "to": 175
+      },
+      {
+        "term": "iWork",
+        "polarity": "positive",
+        "from": 180,
+        "to": 185
+      }
+    ]
+  },
+  {
+    "id": "2090",
+    "text": "Great product, very easy to use and great graphics.",
+    "aspects": [
+      {
+        "term": "graphics",
+        "polarity": "positive",
+        "from": 42,
+        "to": 50
+      },
+      {
+        "term": "use",
+        "polarity": "positive",
+        "from": 28,
+        "to": 31
+      }
+    ]
+  },
+  {
+    "id": "2731",
+    "text": "The first one sent: Touchpad didn't work The second sent: USB didn't work The third sent: Touchpad didn't work The fourth sent: Hasn't arrived yet.",
+    "aspects": [
+      {
+        "term": "Touchpad",
+        "polarity": "negative",
+        "from": 20,
+        "to": 28
+      },
+      {
+        "term": "USB",
+        "polarity": "negative",
+        "from": 58,
+        "to": 61
+      },
+      {
+        "term": "Touchpad",
+        "polarity": "negative",
+        "from": 90,
+        "to": 98
+      }
+    ]
+  },
+  {
+    "id": "1219",
+    "text": "If you buy, pray you dont have major prolems.",
+    "aspects": []
+  },
+  {
+    "id": "232",
+    "text": "For me, five stars is not enough.",
+    "aspects": []
+  },
+  {
+    "id": "324",
+    "text": ":) In the past four years I've had it I have never once gotten a virus.",
+    "aspects": []
+  },
+  {
+    "id": "2894",
+    "text": "The difference is the Toshiba had a lot more memory and hard drive space.",
+    "aspects": [
+      {
+        "term": "memory",
+        "polarity": "positive",
+        "from": 45,
+        "to": 51
+      },
+      {
+        "term": "hard drive space",
+        "polarity": "positive",
+        "from": 56,
+        "to": 72
+      }
+    ]
+  },
+  {
+    "id": "2051",
+    "text": "When calling Dell for help, reurn, or a new computer they were not useful and left it up to myself to figure out what to do with it.",
+    "aspects": []
+  },
+  {
+    "id": "448",
+    "text": "Also the display is exceptional!",
+    "aspects": [
+      {
+        "term": "display",
+        "polarity": "positive",
+        "from": 9,
+        "to": 16
+      }
+    ]
+  },
+  {
+    "id": "1971",
+    "text": "I fell in love with the hp pavillion and that was my replacement and now I could not imagine going back to an acer at all.",
+    "aspects": []
+  },
+  {
+    "id": "1187",
+    "text": "Another included program that is laughable is the chess game.",
+    "aspects": [
+      {
+        "term": "included program",
+        "polarity": "negative",
+        "from": 8,
+        "to": 24
+      }
+    ]
+  },
+  {
+    "id": "1987",
+    "text": "The cover for the DVD drive soon came off, too--a mark of poor construction quality.",
+    "aspects": [
+      {
+        "term": "cover for the DVD drive",
+        "polarity": "negative",
+        "from": 4,
+        "to": 27
+      },
+      {
+        "term": "construction quality",
+        "polarity": "negative",
+        "from": 63,
+        "to": 83
+      }
+    ]
+  },
+  {
+    "id": "2607",
+    "text": "There is nothing better.",
+    "aspects": []
+  },
+  {
+    "id": "198",
+    "text": "do a quick search on the internet see if im the only one.",
+    "aspects": []
+  },
+  {
+    "id": "2846",
+    "text": "It works great for general internet use, Microsoft Office apps, home bookkeeping, etc.",
+    "aspects": [
+      {
+        "term": "Microsoft Office apps",
+        "polarity": "positive",
+        "from": 41,
+        "to": 62
+      },
+      {
+        "term": "internet use",
+        "polarity": "positive",
+        "from": 27,
+        "to": 39
+      }
+    ]
+  },
+  {
+    "id": "2548",
+    "text": "The track pad to me is what really stands out though, you can do several different things with it just depending on how many fingers you use on the track pad, awesome thinking Apple!",
+    "aspects": [
+      {
+        "term": "track pad",
+        "polarity": "positive",
+        "from": 4,
+        "to": 13
+      },
+      {
+        "term": "track pad",
+        "polarity": "positive",
+        "from": 148,
+        "to": 157
+      }
+    ]
+  },
+  {
+    "id": "2122",
+    "text": "I love how easy every thing is to do on my Apple products.",
+    "aspects": []
+  },
+  {
+    "id": "929",
+    "text": "The love part of my relationship with this laptop doesn't take very long.",
+    "aspects": []
+  },
+  {
+    "id": "2195",
+    "text": "I was very worried about making the two compatible- but literally, it was so simple I was almost worried that I was doing something wrong.",
+    "aspects": []
+  },
+  {
+    "id": "2443",
+    "text": "Boots up fast and runs great!",
+    "aspects": [
+      {
+        "term": "Boots up",
+        "polarity": "positive",
+        "from": 0,
+        "to": 8
+      },
+      {
+        "term": "runs",
+        "polarity": "positive",
+        "from": 18,
+        "to": 22
+      }
+    ]
+  },
+  {
+    "id": "1984",
+    "text": "Who couldn't love a DVD burner, 80-gigabyte HD, and fairly new graphics chip? As I soon discovered, though, there is a reason for which similarly-configured Sony and Toshiba machines cost more: they use higher-quality components that are faster, better-configured, and end up lasting a lot longer.",
+    "aspects": [
+      {
+        "term": "HD",
+        "polarity": "positive",
+        "from": 44,
+        "to": 46
+      },
+      {
+        "term": "graphics chip",
+        "polarity": "positive",
+        "from": 63,
+        "to": 76
+      },
+      {
+        "term": "components",
+        "polarity": "positive",
+        "from": 218,
+        "to": 228
+      },
+      {
+        "term": "DVD burner",
+        "polarity": "positive",
+        "from": 20,
+        "to": 30
+      }
+    ]
+  },
+  {
+    "id": "2296",
+    "text": "You won't have to spend gobs of money on some inefficient virus program that needs to be updated every month and that constantly drains your wallet.",
+    "aspects": [
+      {
+        "term": "virus program",
+        "polarity": "negative",
+        "from": 58,
+        "to": 71
+      }
+    ]
+  },
+  {
+    "id": "2333",
+    "text": "Obviously one of the most important features of any computer is the \"human interface.",
+    "aspects": [
+      {
+        "term": "features",
+        "polarity": "neutral",
+        "from": 36,
+        "to": 44
+      },
+      {
+        "term": "human interface",
+        "polarity": "neutral",
+        "from": 69,
+        "to": 84
+      }
+    ]
+  },
+  {
+    "id": "2599",
+    "text": "I am a full Mac convert now.",
+    "aspects": []
+  },
+  {
+    "id": "382",
+    "text": "It took me a while top get away from the land of PCs, but now that I have, I can't see myself going back to it.",
+    "aspects": []
+  },
+  {
+    "id": "2956",
+    "text": "It is well worth the money it cost, Very good investment.",
+    "aspects": [
+      {
+        "term": "cost",
+        "polarity": "positive",
+        "from": 30,
+        "to": 34
+      }
+    ]
+  },
+  {
+    "id": "2989",
+    "text": "Great, quick laptop for the money.",
+    "aspects": []
+  },
+  {
+    "id": "1974",
+    "text": "With what I paid for this computer it should have had everything on it.",
+    "aspects": []
+  },
+  {
+    "id": "2543",
+    "text": "i give this laptop a five star review i love it and it has done chams for me.",
+    "aspects": []
+  },
+  {
+    "id": "268",
+    "text": "this is one of the reasons I purchased it.",
+    "aspects": []
+  },
+  {
+    "id": "313",
+    "text": "I also purchased iWork to go with it which has programs for word processing, spreadsheets, and presentations (similar to Microsoft Office).",
+    "aspects": [
+      {
+        "term": "iWork",
+        "polarity": "neutral",
+        "from": 17,
+        "to": 22
+      },
+      {
+        "term": "programs",
+        "polarity": "neutral",
+        "from": 47,
+        "to": 55
+      },
+      {
+        "term": "Microsoft Office",
+        "polarity": "neutral",
+        "from": 121,
+        "to": 137
+      },
+      {
+        "term": "word processing",
+        "polarity": "neutral",
+        "from": 60,
+        "to": 75
+      },
+      {
+        "term": "spreadsheets",
+        "polarity": "neutral",
+        "from": 77,
+        "to": 89
+      },
+      {
+        "term": "presentations",
+        "polarity": "neutral",
+        "from": 95,
+        "to": 108
+      }
+    ]
+  },
+  {
+    "id": "585",
+    "text": "It is the easiest computer I have ever used",
+    "aspects": []
+  },
+  {
+    "id": "774",
+    "text": "If you are looking for a netbook pc DO NOT BUY FROM ASUS!!!",
+    "aspects": []
+  },
+  {
+    "id": "84",
+    "text": "While I mostly use it for email, internet and gaming, I'm confident all other applications live up to the high standard I've come to appreciate from Mac laptops.",
+    "aspects": [
+      {
+        "term": "applications",
+        "polarity": "positive",
+        "from": 78,
+        "to": 90
+      },
+      {
+        "term": "internet",
+        "polarity": "neutral",
+        "from": 33,
+        "to": 41
+      },
+      {
+        "term": "gaming",
+        "polarity": "neutral",
+        "from": 46,
+        "to": 52
+      }
+    ]
+  },
+  {
+    "id": "2764",
+    "text": "I took 3-4 years researching brands and prices of laptops.",
+    "aspects": [
+      {
+        "term": "prices",
+        "polarity": "neutral",
+        "from": 40,
+        "to": 46
+      }
+    ]
+  },
+  {
+    "id": "216",
+    "text": "The Macbook is a fantastic laptop.",
+    "aspects": []
+  },
+  {
+    "id": "230",
+    "text": "All of them were Windows machines.",
+    "aspects": []
+  },
+  {
+    "id": "302",
+    "text": "I highly recommend this laptop to anybody that wants great performance from a laptop and would like to relax and not become enraged cursing the gods about to throw your laptop out the door.",
+    "aspects": [
+      {
+        "term": "performance",
+        "polarity": "positive",
+        "from": 59,
+        "to": 70
+      }
+    ]
+  },
+  {
+    "id": "1356",
+    "text": "Unfortunately, that is not the case.",
+    "aspects": []
+  },
+  {
+    "id": "2395",
+    "text": "It is easy to use, good quality and good price.",
+    "aspects": [
+      {
+        "term": "quality",
+        "polarity": "positive",
+        "from": 24,
+        "to": 31
+      },
+      {
+        "term": "price",
+        "polarity": "positive",
+        "from": 41,
+        "to": 46
+      },
+      {
+        "term": "use",
+        "polarity": "positive",
+        "from": 14,
+        "to": 17
+      }
+    ]
+  },
+  {
+    "id": "1262",
+    "text": "Eventually the screen went blank and the computer would not turn on.",
+    "aspects": []
+  },
+  {
+    "id": "1108",
+    "text": "Very disappointed!",
+    "aspects": []
+  },
+  {
+    "id": "492",
+    "text": "It was a huge monstrosity of a Laptop!",
+    "aspects": []
+  },
+  {
+    "id": "1572",
+    "text": "From the moment I opened the box to the present it has been a great joy.",
+    "aspects": []
+  },
+  {
+    "id": "2998",
+    "text": "That being said after 2 weeks of owning every time I start it up now it gives me a black screen for 5-8 seconds stating pxe-e61 media test error check cable.",
+    "aspects": []
+  },
+  {
+    "id": "2382",
+    "text": "Probably as good as you can get in a netbook, does everything I ask for and has some very good unexpected pluses.",
+    "aspects": []
+  },
+  {
+    "id": "2467",
+    "text": "Most laptops and notebooks are difficult to key on.",
+    "aspects": []
+  },
+  {
+    "id": "1451",
+    "text": "i have had my dell latitude for almost three years.",
+    "aspects": []
+  },
+  {
+    "id": "1417",
+    "text": "The board has a bad connector with the power supply and shortly after warrenty expires the power supply will start having issues.",
+    "aspects": [
+      {
+        "term": "board",
+        "polarity": "negative",
+        "from": 4,
+        "to": 9
+      },
+      {
+        "term": "connector",
+        "polarity": "negative",
+        "from": 20,
+        "to": 29
+      },
+      {
+        "term": "power supply",
+        "polarity": "negative",
+        "from": 39,
+        "to": 51
+      },
+      {
+        "term": "warrenty",
+        "polarity": "negative",
+        "from": 70,
+        "to": 78
+      },
+      {
+        "term": "power supply",
+        "polarity": "negative",
+        "from": 39,
+        "to": 51
+      }
+    ]
+  },
+  {
+    "id": "2729",
+    "text": "returned it to walmart.",
+    "aspects": []
+  },
+  {
+    "id": "998",
+    "text": "The notebook would not turn back on again.",
+    "aspects": []
+  },
+  {
+    "id": "2213",
+    "text": "I use iphoto all the time, which is a great program for anyone who is into photography - amateurs and experts alike.",
+    "aspects": [
+      {
+        "term": "iphoto",
+        "polarity": "positive",
+        "from": 6,
+        "to": 12
+      },
+      {
+        "term": "program",
+        "polarity": "positive",
+        "from": 44,
+        "to": 51
+      }
+    ]
+  },
+  {
+    "id": "407",
+    "text": "Oh yeah, don't forget the expensive shipping to and from HP.",
+    "aspects": [
+      {
+        "term": "shipping",
+        "polarity": "negative",
+        "from": 36,
+        "to": 44
+      }
+    ]
+  },
+  {
+    "id": "785",
+    "text": "I spoke to 4 different people and was told they needed to transfer me to a 5th person!",
+    "aspects": []
+  },
+  {
+    "id": "823",
+    "text": "It gets stuck all of the time you use it, and you have to keep tapping on it to get it to work.",
+    "aspects": [
+      {
+        "term": "use",
+        "polarity": "negative",
+        "from": 34,
+        "to": 37
+      },
+      {
+        "term": "work",
+        "polarity": "negative",
+        "from": 90,
+        "to": 94
+      }
+    ]
+  },
+  {
+    "id": "1531",
+    "text": "The programs are great, like iphoto (love the editing capabilities), imail (which can incorporate with the address book on the ipod and ipad), imovie, etc.",
+    "aspects": [
+      {
+        "term": "programs",
+        "polarity": "positive",
+        "from": 4,
+        "to": 12
+      },
+      {
+        "term": "iphoto",
+        "polarity": "positive",
+        "from": 29,
+        "to": 35
+      },
+      {
+        "term": "imail",
+        "polarity": "positive",
+        "from": 69,
+        "to": 74
+      },
+      {
+        "term": "imovie",
+        "polarity": "positive",
+        "from": 143,
+        "to": 149
+      }
+    ]
+  },
+  {
+    "id": "2372",
+    "text": "The netbook is easier for me to take to bed and carry around with me.",
+    "aspects": []
+  },
+  {
+    "id": "1398",
+    "text": "although its windows vista compared to windows xp sucks.",
+    "aspects": [
+      {
+        "term": "windows vista",
+        "polarity": "negative",
+        "from": 13,
+        "to": 26
+      },
+      {
+        "term": "windows xp",
+        "polarity": "positive",
+        "from": 39,
+        "to": 49
+      }
+    ]
+  },
+  {
+    "id": "387",
+    "text": "The keyboard is slick and quiet and not bulky like some other laptops I have had in the past.",
+    "aspects": [
+      {
+        "term": "keyboard",
+        "polarity": "positive",
+        "from": 4,
+        "to": 12
+      }
+    ]
+  },
+  {
+    "id": "1394",
+    "text": "i cant believe HP put this out.",
+    "aspects": []
+  },
+  {
+    "id": "1052",
+    "text": "The buttons you have to press a little harder than most.",
+    "aspects": [
+      {
+        "term": "buttons",
+        "polarity": "negative",
+        "from": 4,
+        "to": 11
+      }
+    ]
+  },
+  {
+    "id": "906",
+    "text": "Not worth it one bit.",
+    "aspects": []
+  },
+  {
+    "id": "342",
+    "text": "Bought with a credit card.",
+    "aspects": []
+  },
+  {
+    "id": "881",
+    "text": "After 2 months of complaints, Asus finally sent the right power supply to my techies.",
+    "aspects": [
+      {
+        "term": "power supply",
+        "polarity": "neutral",
+        "from": 58,
+        "to": 70
+      },
+      {
+        "term": "techies",
+        "polarity": "neutral",
+        "from": 77,
+        "to": 84
+      }
+    ]
+  },
+  {
+    "id": "2414",
+    "text": "The 17 inch screen is very large, but the computer is very light.",
+    "aspects": [
+      {
+        "term": "17 inch screen",
+        "polarity": "negative",
+        "from": 4,
+        "to": 18
+      }
+    ]
+  },
+  {
+    "id": "1413",
+    "text": "Also, because of the size and consistancy of the laptop computer, some websites wouldn't even attempt to work on the computer because of browser problems.",
+    "aspects": [
+      {
+        "term": "size",
+        "polarity": "negative",
+        "from": 21,
+        "to": 25
+      },
+      {
+        "term": "consistancy",
+        "polarity": "negative",
+        "from": 30,
+        "to": 41
+      }
+    ]
+  },
+  {
+    "id": "1629",
+    "text": "I took it home and within 30 min, it was freezing up and did the \"blue screen of death\".",
+    "aspects": []
+  },
+  {
+    "id": "1080",
+    "text": "Also, HDD secures inside using rails, and there is only one set on the main hard drive.",
+    "aspects": [
+      {
+        "term": "HDD",
+        "polarity": "positive",
+        "from": 6,
+        "to": 9
+      },
+      {
+        "term": "rails",
+        "polarity": "neutral",
+        "from": 31,
+        "to": 36
+      },
+      {
+        "term": "hard drive",
+        "polarity": "neutral",
+        "from": 76,
+        "to": 86
+      }
+    ]
+  },
+  {
+    "id": "2792",
+    "text": "The only thing I don't understand is that the resolution of the screen isn't high enough for some pages, such as Yahoo!Mail.",
+    "aspects": [
+      {
+        "term": "resolution of the screen",
+        "polarity": "negative",
+        "from": 46,
+        "to": 70
+      }
+    ]
+  },
+  {
+    "id": "2689",
+    "text": "I dislike the weight and size, cubersome.",
+    "aspects": [
+      {
+        "term": "weight",
+        "polarity": "negative",
+        "from": 14,
+        "to": 20
+      },
+      {
+        "term": "size",
+        "polarity": "negative",
+        "from": 25,
+        "to": 29
+      }
+    ]
+  },
+  {
+    "id": "2740",
+    "text": "It has no camera but, I can always buy and install one easy.",
+    "aspects": [
+      {
+        "term": "camera",
+        "polarity": "neutral",
+        "from": 10,
+        "to": 16
+      }
+    ]
+  },
+  {
+    "id": "2083",
+    "text": "It's priced very reasonable and works very well right out of the box.",
+    "aspects": [
+      {
+        "term": "priced",
+        "polarity": "positive",
+        "from": 5,
+        "to": 11
+      },
+      {
+        "term": "works",
+        "polarity": "positive",
+        "from": 32,
+        "to": 37
+      }
+    ]
+  },
+  {
+    "id": "202",
+    "text": "I am glad I did my research.",
+    "aspects": []
+  },
+  {
+    "id": "509",
+    "text": "So I called, AGAIN.",
+    "aspects": []
+  },
+  {
+    "id": "2281",
+    "text": "It is a big big, but since it has a 18.4\" screen what would you expect!",
+    "aspects": [
+      {
+        "term": "18.4\" screen",
+        "polarity": "neutral",
+        "from": 36,
+        "to": 48
+      }
+    ]
+  },
+  {
+    "id": "2529",
+    "text": "Well, I have to say since I bought my Mac, I won't ever go back to any Windows.",
+    "aspects": [
+      {
+        "term": "Windows",
+        "polarity": "negative",
+        "from": 71,
+        "to": 78
+      }
+    ]
+  },
+  {
+    "id": "2988",
+    "text": "It's a great product for a great price!",
+    "aspects": [
+      {
+        "term": "price",
+        "polarity": "positive",
+        "from": 33,
+        "to": 38
+      }
+    ]
+  },
+  {
+    "id": "1927",
+    "text": "By the time I was finally able to get a work order to get it fixed I had been without my computer for almost a week while I was an Online College Student, so it was very inconvenient and I had to send it off and be without it while it was being fixed also.",
+    "aspects": []
+  },
+  {
+    "id": "3002",
+    "text": "Maybe not the cutting edge (Satellite L455D) but it is a workhorse.",
+    "aspects": []
+  },
+  {
+    "id": "2569",
+    "text": "It is extremely user friendly and intuitive.",
+    "aspects": []
+  },
+  {
+    "id": "2494",
+    "text": "The big screen allows you to enjoy watching movies , pictures and etc!",
+    "aspects": [
+      {
+        "term": "screen",
+        "polarity": "positive",
+        "from": 8,
+        "to": 14
+      }
+    ]
+  },
+  {
+    "id": "2161",
+    "text": "This is great if you have several lectures back to back and don't have a chance to charge during one of the lectures.",
+    "aspects": [
+      {
+        "term": "charge",
+        "polarity": "positive",
+        "from": 83,
+        "to": 89
+      }
+    ]
+  },
+  {
+    "id": "2352",
+    "text": "A key contributor that led me to Mac is the art aspect.",
+    "aspects": [
+      {
+        "term": "art aspect",
+        "polarity": "positive",
+        "from": 44,
+        "to": 54
+      }
+    ]
+  },
+  {
+    "id": "349",
+    "text": "i also love having the extra calculator number set up on the keyboard which most laptops do not have.",
+    "aspects": [
+      {
+        "term": "keyboard",
+        "polarity": "positive",
+        "from": 61,
+        "to": 69
+      }
+    ]
+  },
+  {
+    "id": "1560",
+    "text": "It allows me to do everything I need from a computer and more.",
+    "aspects": []
+  },
+  {
+    "id": "2540",
+    "text": "the programs are esay to use and are quick to process this computer works like a charm.",
+    "aspects": [
+      {
+        "term": "programs",
+        "polarity": "positive",
+        "from": 4,
+        "to": 12
+      },
+      {
+        "term": "use",
+        "polarity": "positive",
+        "from": 25,
+        "to": 28
+      }
+    ]
+  },
+  {
+    "id": "391",
+    "text": "I paid for extra memory and the 17-inch screen, as well as the top of the line DVD and CD burners.",
+    "aspects": [
+      {
+        "term": "memory",
+        "polarity": "neutral",
+        "from": 17,
+        "to": 23
+      },
+      {
+        "term": "17-inch screen",
+        "polarity": "neutral",
+        "from": 32,
+        "to": 46
+      },
+      {
+        "term": "DVD",
+        "polarity": "positive",
+        "from": 79,
+        "to": 82
+      },
+      {
+        "term": "CD burners",
+        "polarity": "positive",
+        "from": 87,
+        "to": 97
+      }
+    ]
+  },
+  {
+    "id": "358",
+    "text": "Small screen somewhat limiting but great for travel.",
+    "aspects": [
+      {
+        "term": "screen",
+        "polarity": "neutral",
+        "from": 6,
+        "to": 12
+      }
+    ]
+  },
+  {
+    "id": "1998",
+    "text": "So, owing to these problems, I went out and got myself an Apple MacBook Pro, which I am using with great satisfaction at this very moment.",
+    "aspects": []
+  },
+  {
+    "id": "1072",
+    "text": "Newegg's RMA service was great as always, I contacted them late Friday night, and they issued me an RMA number and a PrePaid UPS shipping label the very next morning on Saturday.",
+    "aspects": [
+      {
+        "term": "RMA service",
+        "polarity": "positive",
+        "from": 9,
+        "to": 20
+      }
+    ]
+  },
+  {
+    "id": "2614",
+    "text": "It's great and we will always stick with Apple computers, we have been so happy with them.",
+    "aspects": []
+  },
+  {
+    "id": "2095",
+    "text": "I can render AVCHD movies with little effort, which was a problem for most pc's unless you had a quad core I7.",
+    "aspects": [
+      {
+        "term": "quad core I7",
+        "polarity": "positive",
+        "from": 97,
+        "to": 109
+      }
+    ]
+  },
+  {
+    "id": "2605",
+    "text": "The brand of iTunes has just become ingrained in our lexicon now, but keep in mind that Apple started it all.",
+    "aspects": [
+      {
+        "term": "iTunes",
+        "polarity": "positive",
+        "from": 13,
+        "to": 19
+      }
+    ]
+  },
+  {
+    "id": "1992",
+    "text": "Anyway, in early July of this year, the DVD burner stopped working, and the computer stared having issues with power supply.",
+    "aspects": [
+      {
+        "term": "DVD burner",
+        "polarity": "negative",
+        "from": 40,
+        "to": 50
+      },
+      {
+        "term": "power supply",
+        "polarity": "negative",
+        "from": 111,
+        "to": 123
+      }
+    ]
+  },
+  {
+    "id": "2661",
+    "text": "Overall though, for the money spent it's a great deal.",
+    "aspects": []
+  },
+  {
+    "id": "1201",
+    "text": "Once again, I was told it was the suspicious power supply problem.",
+    "aspects": [
+      {
+        "term": "power supply",
+        "polarity": "negative",
+        "from": 46,
+        "to": 58
+      }
+    ]
+  },
+  {
+    "id": "1032",
+    "text": "I'm going back to DELL.",
+    "aspects": []
+  },
+  {
+    "id": "2101",
+    "text": "Which is great I am running Vista Business and scored a 5.X on the index I have never seen a windows machine have a total score in the 5's.",
+    "aspects": [
+      {
+        "term": "Vista Business",
+        "polarity": "positive",
+        "from": 28,
+        "to": 42
+      }
+    ]
+  },
+  {
+    "id": "1548",
+    "text": "Apparently well-built and gorgeous to look at, the i5 MacBook Pro is a winning combination of price and performance.",
+    "aspects": [
+      {
+        "term": "price",
+        "polarity": "positive",
+        "from": 94,
+        "to": 99
+      },
+      {
+        "term": "performance",
+        "polarity": "positive",
+        "from": 104,
+        "to": 115
+      },
+      {
+        "term": "built",
+        "polarity": "positive",
+        "from": 16,
+        "to": 21
+      },
+      {
+        "term": "look",
+        "polarity": "positive",
+        "from": 38,
+        "to": 42
+      }
+    ]
+  },
+  {
+    "id": "2436",
+    "text": "It also does not have bluetooth.",
+    "aspects": [
+      {
+        "term": "bluetooth",
+        "polarity": "negative",
+        "from": 22,
+        "to": 31
+      }
+    ]
+  },
+  {
+    "id": "1483",
+    "text": "The laptop is outstanding in all aspects except that it has the Windows 7 starter and not the full Windows 7.",
+    "aspects": [
+      {
+        "term": "Windows 7 starter",
+        "polarity": "negative",
+        "from": 64,
+        "to": 81
+      },
+      {
+        "term": "Windows 7",
+        "polarity": "positive",
+        "from": 99,
+        "to": 108
+      }
+    ]
+  },
+  {
+    "id": "340",
+    "text": "They also have a longer service life than other computers (I have several friends who still use the older Apple PowerBooks).",
+    "aspects": [
+      {
+        "term": "service life",
+        "polarity": "positive",
+        "from": 24,
+        "to": 36
+      }
+    ]
+  },
+  {
+    "id": "684",
+    "text": "The keyboard has a wonderful nature feel.",
+    "aspects": [
+      {
+        "term": "keyboard",
+        "polarity": "positive",
+        "from": 4,
+        "to": 12
+      }
+    ]
+  },
+  {
+    "id": "1752",
+    "text": "however, I may have inadvertently thrown out one of the batteries with the shipping carton.",
+    "aspects": [
+      {
+        "term": "batteries",
+        "polarity": "neutral",
+        "from": 56,
+        "to": 65
+      },
+      {
+        "term": "shipping carton",
+        "polarity": "neutral",
+        "from": 75,
+        "to": 90
+      }
+    ]
+  },
+  {
+    "id": "2983",
+    "text": "I purchased two laptops (for my husband and 16 year old daughter).",
+    "aspects": []
+  },
+  {
+    "id": "2425",
+    "text": "It is also extremely pleasing to the eyes without looking too much like an Alienware gaming machine.",
+    "aspects": []
+  },
+  {
+    "id": "30",
+    "text": "Keyboard is great, very quiet for all the typing that I do.",
+    "aspects": [
+      {
+        "term": "Keyboard",
+        "polarity": "positive",
+        "from": 0,
+        "to": 8
+      }
+    ]
+  },
+  {
+    "id": "1581",
+    "text": "Might not make the avid gamer happy but I don't really think that is what this computer is designed for.",
+    "aspects": []
+  },
+  {
+    "id": "2373",
+    "text": "The screen takes some getting use to, because it is smaller than the laptop.",
+    "aspects": [
+      {
+        "term": "screen",
+        "polarity": "negative",
+        "from": 4,
+        "to": 10
+      }
+    ]
+  },
+  {
+    "id": "669",
+    "text": "Waited on getting this computer, but it has been a great change.",
+    "aspects": []
+  },
+  {
+    "id": "1587",
+    "text": "It is in the best condition and has a really high quality.",
+    "aspects": [
+      {
+        "term": "quality",
+        "polarity": "positive",
+        "from": 50,
+        "to": 57
+      }
+    ]
+  },
+  {
+    "id": "1239",
+    "text": "It is the worst laptop ever",
+    "aspects": []
+  },
+  {
+    "id": "2440",
+    "text": "I was looking too closely at the other performance specs and while comparing, I took it for granted that these features were standard.",
+    "aspects": [
+      {
+        "term": "performance specs",
+        "polarity": "neutral",
+        "from": 39,
+        "to": 56
+      },
+      {
+        "term": "features",
+        "polarity": "neutral",
+        "from": 111,
+        "to": 119
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "text": "Obviously, this Macbook is P-E-R-F-E-C-T for me because it does exactly what I need in an easy-to-function way.",
+    "aspects": []
+  },
+  {
+    "id": "2022",
+    "text": "It does not even have the software to play a dvd now.",
+    "aspects": [
+      {
+        "term": "software",
+        "polarity": "negative",
+        "from": 26,
+        "to": 34
+      }
+    ]
+  },
+  {
+    "id": "209",
+    "text": "Connecting to my wireless router via built-in wireless took no time at all.",
+    "aspects": [
+      {
+        "term": "built-in wireless",
+        "polarity": "positive",
+        "from": 37,
+        "to": 54
+      }
+    ]
+  },
+  {
+    "id": "2451",
+    "text": "Im glad that it has such great features in it.",
+    "aspects": [
+      {
+        "term": "features",
+        "polarity": "positive",
+        "from": 31,
+        "to": 39
+      }
+    ]
+  },
+  {
+    "id": "330",
+    "text": "The 13\" MacBook Pro is portable, durable, and very capable.",
+    "aspects": []
+  },
+  {
+    "id": "1244",
+    "text": "If anything, I would only suggest using one of these laptops if only you have to.",
+    "aspects": []
+  },
+  {
+    "id": "1436",
+    "text": "I have Vista, so I am unable to install and uninstall some programs.",
+    "aspects": [
+      {
+        "term": "Vista",
+        "polarity": "negative",
+        "from": 7,
+        "to": 12
+      },
+      {
+        "term": "programs",
+        "polarity": "negative",
+        "from": 60,
+        "to": 68
+      },
+      {
+        "term": "install",
+        "polarity": "negative",
+        "from": 32,
+        "to": 39
+      },
+      {
+        "term": "uninstall",
+        "polarity": "negative",
+        "from": 44,
+        "to": 53
+      }
+    ]
+  },
+  {
+    "id": "1179",
+    "text": "First, you ll discover that the word processing program known as Appleworks rarely translates perfectly on anyone else s computer, if it translates at all.",
+    "aspects": [
+      {
+        "term": "Appleworks",
+        "polarity": "negative",
+        "from": 66,
+        "to": 76
+      },
+      {
+        "term": "word processing program",
+        "polarity": "negative",
+        "from": 32,
+        "to": 55
+      }
+    ]
+  },
+  {
+    "id": "2424",
+    "text": "It is much faster than my desktop which is a Core2 Quad running at 2.83 GHz.",
+    "aspects": [
+      {
+        "term": "Core2 Quad",
+        "polarity": "neutral",
+        "from": 45,
+        "to": 55
+      }
+    ]
+  },
+  {
+    "id": "439",
+    "text": "This is my 3rd Apple Laptop and first MacBook Pro.",
+    "aspects": []
+  },
+  {
+    "id": "2759",
+    "text": "This laptop meets every expectation and Windows 7 is great!",
+    "aspects": [
+      {
+        "term": "Windows 7",
+        "polarity": "positive",
+        "from": 40,
+        "to": 49
+      }
+    ]
+  },
+  {
+    "id": "2476",
+    "text": "I sit down and use my husband's work PC and I don't like it one bit.",
+    "aspects": []
+  },
+  {
+    "id": "27",
+    "text": "The ease of set up was terrific.",
+    "aspects": [
+      {
+        "term": "set up",
+        "polarity": "positive",
+        "from": 12,
+        "to": 18
+      }
+    ]
+  },
+  {
+    "id": "1763",
+    "text": "I am a college student and it has been very useful.",
+    "aspects": []
+  },
+  {
+    "id": "1400",
+    "text": "with the switch being at the top you need to memorize the key combination rather than just flicking a switch.",
+    "aspects": [
+      {
+        "term": "switch",
+        "polarity": "negative",
+        "from": 9,
+        "to": 15
+      },
+      {
+        "term": "switch",
+        "polarity": "negative",
+        "from": 102,
+        "to": 108
+      }
+    ]
+  },
+  {
+    "id": "228",
+    "text": "Quite simply this is the best laptop I have ever owned.",
+    "aspects": []
+  },
+  {
+    "id": "364",
+    "text": "If you are a PC user looking to convert I would HIGHLY recommend it!",
+    "aspects": []
+  },
+  {
+    "id": "2573",
+    "text": "I upgraded the memory and replaced the base Windows 7 Starter to Win 7 Home, and it runs just fine.",
+    "aspects": [
+      {
+        "term": "memory",
+        "polarity": "neutral",
+        "from": 15,
+        "to": 21
+      },
+      {
+        "term": "Windows 7 Starter",
+        "polarity": "neutral",
+        "from": 44,
+        "to": 61
+      },
+      {
+        "term": "Win 7 Home",
+        "polarity": "neutral",
+        "from": 65,
+        "to": 75
+      },
+      {
+        "term": "runs",
+        "polarity": "positive",
+        "from": 84,
+        "to": 88
+      }
+    ]
+  },
+  {
+    "id": "1092",
+    "text": "I Have a friend who has the other model and we put them side by side with the same dvd in (battle of the Smithsonian) After on Hour mine was at 53% life left and his was at 69% life left.",
+    "aspects": []
+  },
+  {
+    "id": "153",
+    "text": "The screen is huge and coloful, but no LED backlighting.",
+    "aspects": [
+      {
+        "term": "screen",
+        "polarity": "positive",
+        "from": 4,
+        "to": 10
+      }
+    ]
+  },
+  {
+    "id": "2828",
+    "text": "Excellent speed for processing data.",
+    "aspects": [
+      {
+        "term": "speed",
+        "polarity": "positive",
+        "from": 10,
+        "to": 15
+      }
+    ]
+  },
+  {
+    "id": "2418",
+    "text": "This is another reason to like the Mac.",
+    "aspects": []
+  },
+  {
+    "id": "2271",
+    "text": "We upgraded the memory to four gigabytes in order to take advantage of the performace increase in speed.",
+    "aspects": [
+      {
+        "term": "memory",
+        "polarity": "neutral",
+        "from": 16,
+        "to": 22
+      },
+      {
+        "term": "speed",
+        "polarity": "positive",
+        "from": 98,
+        "to": 103
+      },
+      {
+        "term": "performace",
+        "polarity": "positive",
+        "from": 75,
+        "to": 85
+      }
+    ]
+  },
+  {
+    "id": "592",
+    "text": "My power supply cord developed exposed wires within the first year of ownership, so it was covered by the Applecare warranty plan.",
+    "aspects": [
+      {
+        "term": "power supply cord",
+        "polarity": "negative",
+        "from": 3,
+        "to": 20
+      },
+      {
+        "term": "Applecare warranty plan",
+        "polarity": "positive",
+        "from": 106,
+        "to": 129
+      }
+    ]
+  },
+  {
+    "id": "776",
+    "text": "I'M REALLY FRUSTRATED BY THIS EXPERIENCE.",
+    "aspects": []
+  },
+  {
+    "id": "1719",
+    "text": "This worked just fine.",
+    "aspects": []
+  },
+  {
+    "id": "205",
+    "text": "Images are crisp and clean.",
+    "aspects": [
+      {
+        "term": "Images",
+        "polarity": "positive",
+        "from": 0,
+        "to": 6
+      }
+    ]
+  },
+  {
+    "id": "1867",
+    "text": "I think part of the problem with this computer is Vista, yet I know Vista isn't the entire issue because my latest purchase was my Acer and it also has Vista (I should have waited the few months to get the next operating system).",
+    "aspects": [
+      {
+        "term": "Vista",
+        "polarity": "negative",
+        "from": 50,
+        "to": 55
+      },
+      {
+        "term": "Vista",
+        "polarity": "negative",
+        "from": 68,
+        "to": 73
+      },
+      {
+        "term": "operating system",
+        "polarity": "neutral",
+        "from": 211,
+        "to": 227
+      },
+      {
+        "term": "Vista",
+        "polarity": "negative",
+        "from": 152,
+        "to": 157
+      }
+    ]
+  },
+  {
+    "id": "446",
+    "text": "I love the glass touchpad.",
+    "aspects": [
+      {
+        "term": "glass touchpad",
+        "polarity": "positive",
+        "from": 11,
+        "to": 25
+      }
+    ]
+  },
+  {
+    "id": "2772",
+    "text": "I just hope the reputation that Toshiba has is true and I won't have to worry about a crash.",
+    "aspects": []
+  },
+  {
+    "id": "873",
+    "text": "I had a toshiba for 10 years.",
+    "aspects": []
+  },
+  {
+    "id": "2935",
+    "text": "The battery life is probably an hour at best.",
+    "aspects": [
+      {
+        "term": "battery life",
+        "polarity": "negative",
+        "from": 4,
+        "to": 16
+      }
+    ]
+  },
+  {
+    "id": "1439",
+    "text": "In short I would never buy a Compaq again.",
+    "aspects": []
+  },
+  {
+    "id": "441",
+    "text": "Excellent LED monitor and well equipped.",
+    "aspects": [
+      {
+        "term": "LED monitor",
+        "polarity": "positive",
+        "from": 10,
+        "to": 21
+      }
+    ]
+  },
+  {
+    "id": "2097",
+    "text": "For me I was lucky and a local store was selling them for $2000 off and Best Buy matched their price so I was able to buy one for under $1000",
+    "aspects": [
+      {
+        "term": "price",
+        "polarity": "positive",
+        "from": 95,
+        "to": 100
+      }
+    ]
+  },
+  {
+    "id": "709",
+    "text": "My brother is a computer wiz and would laugh at me because he used an Apple.",
+    "aspects": []
+  },
+  {
+    "id": "618",
+    "text": "-They reported that the computer is in their headquarters.",
+    "aspects": []
+  },
+  {
+    "id": "2564",
+    "text": "My kids (and dogs) destroyed two power cords by pulling on them.",
+    "aspects": [
+      {
+        "term": "power cords",
+        "polarity": "neutral",
+        "from": 33,
+        "to": 44
+      }
+    ]
+  },
+  {
+    "id": "2530",
+    "text": "It's solid.",
+    "aspects": []
+  },
+  {
+    "id": "369",
+    "text": "I work with kids and they love making short videos on there.",
+    "aspects": []
+  },
+  {
+    "id": "675",
+    "text": "10 plus hours of battery...",
+    "aspects": [
+      {
+        "term": "battery",
+        "polarity": "positive",
+        "from": 17,
+        "to": 24
+      }
+    ]
+  },
+  {
+    "id": "1555",
+    "text": "I always swore by PCs and would never consider a MAC.",
+    "aspects": []
+  },
+  {
+    "id": "1375",
+    "text": "That system is fixed.",
+    "aspects": [
+      {
+        "term": "system",
+        "polarity": "neutral",
+        "from": 5,
+        "to": 11
+      }
+    ]
+  },
+  {
+    "id": "1013",
+    "text": "I will never buy anything from HP again!",
+    "aspects": []
+  }
+]

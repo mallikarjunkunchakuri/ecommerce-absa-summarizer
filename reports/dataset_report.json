@@ -1,0 +1,79 @@
+{
+  "total_raw_records": 3463,
+  "valid_deduplicated_records": 3445,
+  "invalid_or_duplicate_records": 18,
+  "total_aspect_mentions": 2980,
+  "unique_aspect_terms_count": 1191,
+  "sentiment_distribution": {
+    "positive": 1322,
+    "negative": 985,
+    "neutral": 673
+  },
+  "split_counts": {
+    "train": 2572,
+    "validation": 455,
+    "test": 418
+  },
+  "top_15_aspects": [
+    {
+      "term": "screen",
+      "count": 73
+    },
+    {
+      "term": "price",
+      "count": 72
+    },
+    {
+      "term": "use",
+      "count": 61
+    },
+    {
+      "term": "battery life",
+      "count": 60
+    },
+    {
+      "term": "keyboard",
+      "count": 59
+    },
+    {
+      "term": "battery",
+      "count": 52
+    },
+    {
+      "term": "features",
+      "count": 46
+    },
+    {
+      "term": "software",
+      "count": 38
+    },
+    {
+      "term": "performance",
+      "count": 38
+    },
+    {
+      "term": "programs",
+      "count": 37
+    },
+    {
+      "term": "windows",
+      "count": 35
+    },
+    {
+      "term": "hard drive",
+      "count": 33
+    },
+    {
+      "term": "size",
+      "count": 32
+    },
+    {
+      "term": "warranty",
+      "count": 32
+    },
+    {
+      "term": "quality",
+      "count": 28
+    }
+  ]
+}

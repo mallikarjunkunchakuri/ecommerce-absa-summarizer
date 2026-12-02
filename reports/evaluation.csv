@@ -1,0 +1,10 @@
+Model,Metric,Value
+Aspect Extractor,Token Macro F1,0.6986
+Aspect Extractor,Span Precision,0.5339
+Aspect Extractor,Span Recall,0.6703
+Aspect Extractor,Span F1,0.5944
+Sentiment Classifier,Accuracy,0.6379
+Sentiment Classifier,Macro F1,0.5824
+Sentiment (negative),F1-Score,0.5307
+Sentiment (neutral),F1-Score,0.4385
+Sentiment (positive),F1-Score,0.7778

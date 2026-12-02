@@ -1,0 +1,176 @@
+[
+  {
+    "id": "s1",
+    "text": "The camera is excellent, but the battery is poor.",
+    "aspects": [
+      {
+        "term": "camera",
+        "polarity": "positive",
+        "from": 4,
+        "to": 10
+      },
+      {
+        "term": "battery",
+        "polarity": "negative",
+        "from": 33,
+        "to": 40
+      }
+    ]
+  },
+  {
+    "id": "s2",
+    "text": "The battery life is poor, but the display is amazing.",
+    "aspects": [
+      {
+        "term": "battery life",
+        "polarity": "negative",
+        "from": 4,
+        "to": 16
+      },
+      {
+        "term": "display",
+        "polarity": "positive",
+        "from": 35,
+        "to": 42
+      }
+    ]
+  },
+  {
+    "id": "s3",
+    "text": "The camera takes beautiful pictures, and the price is reasonable.",
+    "aspects": [
+      {
+        "term": "camera",
+        "polarity": "positive",
+        "from": 4,
+        "to": 10
+      },
+      {
+        "term": "price",
+        "polarity": "positive",
+        "from": 45,
+        "to": 50
+      }
+    ]
+  },
+  {
+    "id": "s4",
+    "text": "The display is bright and beautiful.",
+    "aspects": [
+      {
+        "term": "display",
+        "polarity": "positive",
+        "from": 4,
+        "to": 11
+      }
+    ]
+  },
+  {
+    "id": "s5",
+    "text": "The delivery was late, but the product quality is good.",
+    "aspects": [
+      {
+        "term": "delivery",
+        "polarity": "negative",
+        "from": 4,
+        "to": 12
+      },
+      {
+        "term": "quality",
+        "polarity": "positive",
+        "from": 47,
+        "to": 54
+      }
+    ]
+  },
+  {
+    "id": "s6",
+    "text": "The price is reasonable.",
+    "aspects": [
+      {
+        "term": "price",
+        "polarity": "positive",
+        "from": 4,
+        "to": 9
+      }
+    ]
+  },
+  {
+    "id": "s7",
+    "text": "The battery life is average.",
+    "aspects": [
+      {
+        "term": "battery life",
+        "polarity": "neutral",
+        "from": 4,
+        "to": 16
+      }
+    ]
+  },
+  {
+    "id": "s8",
+    "text": "Fast performance and quick boot time, but the fan is loud under heavy load.",
+    "aspects": [
+      {
+        "term": "performance",
+        "polarity": "positive",
+        "from": 5,
+        "to": 16
+      },
+      {
+        "term": "boot time",
+        "polarity": "positive",
+        "from": 27,
+        "to": 36
+      },
+      {
+        "term": "fan",
+        "polarity": "negative",
+        "from": 46,
+        "to": 49
+      }
+    ]
+  },
+  {
+    "id": "s9",
+    "text": "Customer service was helpful when my screen cracked.",
+    "aspects": [
+      {
+        "term": "Customer service",
+        "polarity": "positive",
+        "from": 0,
+        "to": 16
+      },
+      {
+        "term": "screen",
+        "polarity": "neutral",
+        "from": 37,
+        "to": 43
+      }
+    ]
+  },
+  {
+    "id": "s10",
+    "text": "Terrible sound quality from the built-in speakers and expensive price.",
+    "aspects": [
+      {
+        "term": "sound quality",
+        "polarity": "negative",
+        "from": 9,
+        "to": 22
+      },
+      {
+        "term": "speakers",
+        "polarity": "negative",
+        "from": 41,
+        "to": 49
+      },
+      {
+        "term": "price",
+        "polarity": "negative",
+        "from": 64,
+        "to": 69
+      }
+    ]
+  }
+]
